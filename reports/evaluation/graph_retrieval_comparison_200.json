@@ -1,0 +1,38 @@
+{
+  "results": {
+    "neo4j_vector_no_expansion": {
+      "recall_at_5": 0.31407883986928087,
+      "recall_at_10": 0.41695576196679135,
+      "mrr": 0.9433333333333335,
+      "questions_evaluated": 200
+    },
+    "graph_expansion_before_gds": {
+      "recall_at_5": 0.31014660543704653,
+      "recall_at_10": 0.4240147654632949,
+      "mrr": 0.94,
+      "questions_evaluated": 200
+    },
+    "graph_expansion_after_gds": {
+      "recall_at_5": 0.2596906129001719,
+      "recall_at_10": 0.4240147654632949,
+      "mrr": 0.7451865079365078,
+      "questions_evaluated": 200
+    },
+    "audit": {
+      "questions_with_missing_gold": 0,
+      "total_graph_only_top10_candidates": 122,
+      "questions_with_varied_page_rank_in_results": 200,
+      "retrieval_k": 10,
+      "expanded_depth": 2,
+      "graph_node_count": 5200,
+      "graph_chunk_count": 48086,
+      "relevance_definition": "retrieved chunk_id is one of the source article's semantic chunk IDs"
+    }
+  },
+  "source": {
+    "questions_file": "data/processed/pubmedqa_matched_by_pubid_200.json",
+    "chunk_file": "data/chunks/pubmedqa_200_semantic_chunks.jsonl",
+    "created_at": "2026-12-09T16:40:34.430830+05:30",
+    "note": "Fresh live Neo4j comparison on current 5,200-article graph after 5,000-article additive build; prior evaluation_results.json retained unchanged."
+  }
+}

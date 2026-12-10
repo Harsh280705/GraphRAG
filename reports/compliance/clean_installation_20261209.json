@@ -1,0 +1,58 @@
+{
+  "validation_date": "2026-12-09",
+  "result": "PASS",
+  "package_source": "submission/GraphRAG_submission_2026-12-09",
+  "python_version": "3.11.0",
+  "python_implementation": "CPython",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "isolated_environment": "C:\\Users\\Harsh\\AppData\\Local\\Temp\\opencode\\graphrag-clean-venv",
+  "clean_source_copy": "C:\\Users\\Harsh\\AppData\\Local\\Temp\\opencode\\graphrag-clean-source",
+  "original_venv_modified": false,
+  "requirements_correction": {
+    "old": "bert-score>=0.7",
+    "new": "bert-score>=0.3.13",
+    "reason": "BERTScore package version line is 0.3.x; no matching distribution version 0.7 exists"
+  },
+  "steps": [
+    {"name": "create separate virtual environment", "passed": true},
+    {"name": "install requirements.txt", "passed": true, "initial_invalid_requirement_failed_then_corrected": true},
+    {"name": "pip check", "passed": true, "output": "No broken requirements found."},
+    {"name": "compilation", "passed": true, "command": "python -m compileall -q app.py config src scripts tests conftest.py"},
+    {"name": "automated tests", "passed": true, "result": "52 passed", "command": "python -m pytest -q"},
+    {"name": "Python imports", "passed": true, "modules": ["app", "spacy", "sentence_transformers", "bert_score", "config.settings", "scripts.run_evaluation"]},
+    {"name": "SciSpacy", "passed": true, "model": "en_core_sci_sm", "model_version": "0.5.4", "spacy_version": "3.7.5"},
+    {"name": "configuration loading", "passed": true, "source": ".env.example", "real_credentials_used": false},
+    {"name": "data path handling", "passed": true, "questions": 200, "questions_file": "data/processed/pubmedqa_matched_by_pubid_200.json", "chunks": "data/chunks/pubmedqa_200_semantic_chunks.jsonl", "base_dir_matches_package_root": true},
+    {"name": "CLI checks", "passed": true, "command": "python scripts/run_evaluation.py --help", "required": ["--questions", "--output"], "optional": ["--chunk-prefix", "--checkpoint", "--checkpoint-every", "--resume", "--force"]},
+    {"name": "application startup", "passed": true, "command": "streamlit run app.py", "health_url": "http://localhost:8601/_stcore/health", "http_status": 200, "body": "ok", "test_server_stopped": true}
+  ],
+  "external_prerequisites": [
+    "Neo4j 5.26.4 (verified original live instance; Neo4j 5+ vector-index capable version required)",
+    "APOC 5.26.5",
+    "Neo4j Graph Data Science (GDS) 2.13.4",
+    "dbms.security.procedures.unrestricted=apoc.*,gds.*",
+    "dbms.security.procedures.allowlist=apoc.*,gds.*",
+    "populated Neo4j graph + online 384-dimensional cosine vector index, or rebuild",
+    "Ollama server 0.40.21 (tested; other server versions with model support may work)",
+    "Ollama model qwen3:8b",
+    "Ollama model nomic-embed-text",
+    "internet access for initial pip package and model downloads",
+    "real Neo4j/API credentials in an uncommitted .env; .env.example has placeholders",
+    "OpenAI credentials only when LLM_PROVIDER=openai"
+  ],
+  "not_tested_inside_python_venv": ["Neo4j service", "APOC service", "GDS service", "Ollama service", "OpenAI provider", "GPU acceleration"],
+  "final_rebuild_test": {
+    "result": "PASS",
+    "package_files_before_report_artifact_rebuild": 89,
+    "clean_source_copy": "C:\\Users\\Harsh\\AppData\\Local\\Temp\\opencode\\graphrag-clean-final-source",
+    "pip_install_requirements": true,
+    "pip_check": true,
+    "compilation": true,
+    "automated_tests": "52 passed",
+    "app_startup_http_200": true,
+    "app_health_body": "ok",
+    "configuration_and_data_checks": true,
+    "scispacy": true
+  },
+  "no_credentials_in_package": true
+}

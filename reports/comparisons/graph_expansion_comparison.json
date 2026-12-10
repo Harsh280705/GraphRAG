@@ -1,0 +1,1918 @@
+[
+  {
+    "question": "Does open access endoscopy close the door to an adequately informed patient?",
+    "retrieved_without_graph": [
+      {
+        "chunk_id": "semantic::PMID:10922093::10",
+        "article_id": "PMID:10922093",
+        "text": "CONCLUSIONS: Patients undergoing open access procedures are less likely to be properly informed about their endoscopic procedure.",
+        "vector_similarity": 0.8905620574951172,
+        "graph_distance": null,
+        "combined_score": 0.6233934402465819,
+        "connected_entities": [
+          "patients",
+          "CONCLUSIONS",
+          "endoscopic procedure"
+        ]
+      },
+      {
+        "chunk_id": "semantic::PMID:10922093::11",
+        "article_id": "PMID:10922093",
+        "text": "Our results indicate that with open access endoscopy, a defined mechanism needs to be in place for communication of endoscopic results to the patient.",
+        "vector_similarity": 0.8825371265411377,
+        "graph_distance": null,
+        "combined_score": 0.6177759885787963,
+        "connected_entities": [
+          "mechanism",
+          "RESULTS",
+          "patient",
+          "access endoscopy",
+          "communication",
+          "endoscopic"
+        ]
+      },
+      {
+        "chunk_id": "semantic::PMID:10922093::0",
+        "article_id": "PMID:10922093",
+        "text": "BACKGROUND: The use of open access endoscopy is increasing.",
+        "vector_similarity": 0.8576438426971436,
+        "graph_distance": null,
+        "combined_score": 0.6003506898880004,
+        "connected_entities": [
+          "increasing",
+          "BACKGROUND",
+          "access endoscopy"
+        ]
+      },
+      {
+        "chunk_id": "semantic::PMID:10922093::2",
+        "article_id": "PMID:10922093",
+        "text": "The aim of our study was to compare the extent of preknowledge of procedures and test explanation, patient medical complexity, information transfer and overall patient satisfaction between a patient group referred for outpatient open access endoscopy versus a patient group from a gastrointestinal (GI) subspecialty clinic.",
+        "vector_similarity": 0.8215768337249756,
+        "graph_distance": null,
+        "combined_score": 0.5751037836074828,
+        "connected_entities": [
+          "patient medical complexity",
+          "procedures",
+          "gastrointestinal (GI) subspecialty clinic",
+          "preknowledge",
+          "access endoscopy",
+          "patient satisfaction",
+          "information transfer",
+          "test explanation",
+          "study",
+          "patient group",
+          "compare",
+          "outpatient"
+        ]
+      },
+      {
+        "chunk_id": "semantic::PMID:10922093::3",
+        "article_id": "PMID:10922093",
+        "text": "METHODS: Information was obtained from all patients presenting for outpatient upper and lower endoscopy by using a 1-page questionnaire.",
+        "vector_similarity": 0.7867612838745117,
+        "graph_distance": null,
+        "combined_score": 0.5507328987121581,
+        "connected_entities": [
+          "upper",
+          "Information",
+          "patients",
+          "METHODS",
+          "outpatient",
+          "1-page questionnaire"
+        ]
+      }
+    ],
+    "answer_without_graph": "**Answer:**  \nEvidence from the research abstracts indicates that open access endoscopy may hinder adequate patient information. Specifically:  \n- **Evidence 1 (PMID:10922093)** states that patients undergoing open access procedures are *less likely to be properly informed* about their endoscopic procedure.  \n- **Evidence 2 (PMID:10922093)** highlights the need for a *defined mechanism* to communicate endoscopic results to patients, suggesting current practices may inadequately inform patients.  \n\nThese findings imply that open access endoscopy could close the door to adequate patient information, necessitating structured processes to ensure informed consent and result communication. The study\u2019s methodology (Evidence 5) and context (Evidence 3) support these conclusions but do not contradict them.  \n\n**Conclusion:** The evidence suggests open access endoscopy may compromise patient information, requiring targeted interventions to address this gap.",
+    "retrieved_with_graph": [
+      {
+        "chunk_id": "semantic::PMID:10922093::2",
+        "article_id": "PMID:10922093",
+        "text": "The aim of our study was to compare the extent of preknowledge of procedures and test explanation, patient medical complexity, information transfer and overall patient satisfaction between a patient group referred for outpatient open access endoscopy versus a patient group from a gastrointestinal (GI) subspecialty clinic.",
+        "vector_similarity": 0.8215768337249756,
+        "graph_distance": null,
+        "combined_score": 0.5751037836074828,
+        "connected_entities": [
+          "patient medical complexity",
+          "procedures",
+          "gastrointestinal (GI) subspecialty clinic",
+          "preknowledge",
+          "access endoscopy",
+          "patient satisfaction",
+          "information transfer",
+          "test explanation",
+          "study",
+          "patient group",
+          "compare",
+          "outpatient"
+        ],
+        "graph_centrality": 3.0207897400592647,
+        "final_score": 0.7025726485252379
+      },
+      {
+        "chunk_id": "semantic::PMID:10922093::10",
+        "article_id": "PMID:10922093",
+        "text": "CONCLUSIONS: Patients undergoing open access procedures are less likely to be properly informed about their endoscopic procedure.",
+        "vector_similarity": 0.8905620574951172,
+        "graph_distance": null,
+        "combined_score": 0.6233934402465819,
+        "connected_entities": [
+          "patients",
+          "CONCLUSIONS",
+          "endoscopic procedure"
+        ],
+        "graph_centrality": 0.9612404689154856,
+        "final_score": 0.5318379082104246
+      },
+      {
+        "chunk_id": "semantic::PMID:10922093::11",
+        "article_id": "PMID:10922093",
+        "text": "Our results indicate that with open access endoscopy, a defined mechanism needs to be in place for communication of endoscopic results to the patient.",
+        "vector_similarity": 0.8825371265411377,
+        "graph_distance": null,
+        "combined_score": 0.6177759885787963,
+        "connected_entities": [
+          "mechanism",
+          "RESULTS",
+          "patient",
+          "access endoscopy",
+          "communication",
+          "endoscopic"
+        ],
+        "graph_centrality": 0.5939423727312961,
+        "final_score": 0.49142866506091964
+      },
+      {
+        "chunk_id": "semantic::PMID:10922093::3",
+        "article_id": "PMID:10922093",
+        "text": "METHODS: Information was obtained from all patients presenting for outpatient upper and lower endoscopy by using a 1-page questionnaire.",
+        "vector_similarity": 0.7867612838745117,
+        "graph_distance": null,
+        "combined_score": 0.5507328987121581,
+        "connected_entities": [
+          "upper",
+          "Information",
+          "patients",
+          "METHODS",
+          "outpatient",
+          "1-page questionnaire"
+        ],
+        "graph_centrality": 0.9612404689154856,
+        "final_score": 0.48097552913632796
+      },
+      {
+        "chunk_id": "semantic::PMID:10922093::0",
+        "article_id": "PMID:10922093",
+        "text": "BACKGROUND: The use of open access endoscopy is increasing.",
+        "vector_similarity": 0.8576438426971436,
+        "graph_distance": null,
+        "combined_score": 0.6003506898880004,
+        "connected_entities": [
+          "increasing",
+          "BACKGROUND",
+          "access endoscopy"
+        ],
+        "graph_centrality": 0.5939423727312961,
+        "final_score": 0.47923095597736254
+      }
+    ],
+    "answer_with_graph": "**Answer:**  \nThe study (PMID:10922093) concludes that patients undergoing open access endoscopy are **less likely to be properly informed** about their procedures compared to those in a gastrointestinal subspecialty clinic (Evidence 2). Additionally, the research highlights a need for a **defined mechanism to communicate endoscopic results** to patients under open access models (Evidence 3). These findings suggest that open access endoscopy may pose challenges to ensuring adequate patient information, though the study does not explicitly state that it \"closes the door\" entirely. The evidence underscores gaps in information transfer and the importance of structured communication protocols.  \n\n**Key claims supported by evidence:**  \n- Patients with open access procedures are less likely to be properly informed (Evidence 2, PMID:10922093).  \n- A communication mechanism is needed for endoscopic results under open access (Evidence 3, PMID:10922093).  \n\n**Note:** The abstract does not provide direct data on patient satisfaction or the extent of uninformed decisions, so conclusions about \"closing the door\" are inferred from the observed gaps in information transfer."
+  },
+  {
+    "question": "Are sports medicine journals relevant and applicable to practitioners and athletes?",
+    "retrieved_without_graph": [
+      {
+        "chunk_id": "semantic::PMID:15388567::4",
+        "article_id": "PMID:15388567",
+        "text": "CONCLUSIONS: There is a dearth of studies addressing diagnostic and treatment interventions in the sports medicine literature.",
+        "vector_similarity": 0.861884355545044,
+        "graph_distance": null,
+        "combined_score": 0.6033190488815308,
+        "connected_entities": [
+          "literature",
+          "treatment interventions",
+          "dearth",
+          "diagnostic",
+          "CONCLUSIONS",
+          "sports medicine",
+          "studies"
+        ]
+      },
+      {
+        "chunk_id": "semantic::PMID:15388567::1",
+        "article_id": "PMID:15388567",
+        "text": "METHODS: Original research articles, short reports, and case reports published in four major sport and exercise medicine journals were studied and classified according to the main topic of study and type of subjects used.",
+        "vector_similarity": 0.8513565063476562,
+        "graph_distance": null,
+        "combined_score": 0.5959495544433593,
+        "connected_entities": [
+          "subjects",
+          "METHODS",
+          "sport",
+          "case reports",
+          "exercise medicine",
+          "published",
+          "short reports",
+          "Original research articles",
+          "study"
+        ]
+      },
+      {
+        "chunk_id": "semantic::PMID:15388567::0",
+        "article_id": "PMID:15388567",
+        "text": "OBJECTIVE: To examine the evidence base of sports medicine research and assess how relevant and applicable it is to everyday practice.",
+        "vector_similarity": 0.8469858169555664,
+        "graph_distance": null,
+        "combined_score": 0.5928900718688964,
+        "connected_entities": [
+          "everyday",
+          "assess",
+          "evidence",
+          "research",
+          "practice",
+          "OBJECTIVE",
+          "relevant",
+          "sports medicine"
+        ]
+      },
+      {
+        "chunk_id": "semantic::PMID:15388567::2",
+        "article_id": "PMID:15388567",
+        "text": "RESULTS: The most common topic was sports science, and very few studies related to the treatment of injuries and medical conditions.",
+        "vector_similarity": 0.8107655048370361,
+        "graph_distance": null,
+        "combined_score": 0.5675358533859253,
+        "connected_entities": [
+          "science",
+          "sports",
+          "studies",
+          "injuries",
+          "RESULTS",
+          "medical conditions",
+          "treatment"
+        ]
+      },
+      {
+        "chunk_id": "semantic::PMID:15388567::5",
+        "article_id": "PMID:15388567",
+        "text": "The evidence base for sports medicine must continue to increase in terms of volume and quality.",
+        "vector_similarity": 0.7888603210449219,
+        "graph_distance": null,
+        "combined_score": 0.5522022247314453,
+        "connected_entities": [
+          "evidence base",
+          "sports medicine",
+          "quality",
+          "volume",
+          "increase"
+        ]
+      }
+    ],
+    "answer_without_graph": "**Answer:**  \nThe evidence suggests that sports medicine journals have limited relevance and applicability to practitioners and athletes. **Evidence 3** states the objective was to assess the relevance and applicability of sports medicine research to everyday practice, but **Evidence 4** highlights that the most common topics in these journals are sports science, with very few studies addressing injury treatment or medical conditions. **Evidence 1** further supports this by noting a \"dearth of studies\" on diagnostic and treatment interventions, which are critical for practical application. **Evidence 5** emphasizes the need for increased volume and quality of research in the field, implying current journals may not fully meet clinical or athletic needs. While journals exist, their focus on sports science over clinical interventions suggests gaps in direct applicability.  \n\n**Conclusion:** Sports medicine journals are somewhat relevant but lack sufficient high-quality, practice-focused studies on injury treatment and diagnostics, as noted in the evidence (PMID:15388567).",
+    "retrieved_with_graph": [
+      {
+        "chunk_id": "semantic::PMID:15388567::1",
+        "article_id": "PMID:15388567",
+        "text": "METHODS: Original research articles, short reports, and case reports published in four major sport and exercise medicine journals were studied and classified according to the main topic of study and type of subjects used.",
+        "vector_similarity": 0.8513565063476562,
+        "graph_distance": null,
+        "combined_score": 0.5959495544433593,
+        "connected_entities": [
+          "subjects",
+          "METHODS",
+          "sport",
+          "case reports",
+          "exercise medicine",
+          "published",
+          "short reports",
+          "Original research articles",
+          "study"
+        ],
+        "graph_centrality": 2.286193547690884,
+        "final_score": 0.7171646881103515
+      },
+      {
+        "chunk_id": "semantic::PMID:15388567::4",
+        "article_id": "PMID:15388567",
+        "text": "CONCLUSIONS: There is a dearth of studies addressing diagnostic and treatment interventions in the sports medicine literature.",
+        "vector_similarity": 0.861884355545044,
+        "graph_distance": null,
+        "combined_score": 0.6033190488815308,
+        "connected_entities": [
+          "literature",
+          "treatment interventions",
+          "dearth",
+          "diagnostic",
+          "CONCLUSIONS",
+          "sports medicine",
+          "studies"
+        ],
+        "graph_centrality": 1.6129551368810524,
+        "final_score": 0.6339793165170189
+      },
+      {
+        "chunk_id": "semantic::PMID:15388567::5",
+        "article_id": "PMID:15388567",
+        "text": "The evidence base for sports medicine must continue to increase in terms of volume and quality.",
+        "vector_similarity": 0.7888603210449219,
+        "graph_distance": null,
+        "combined_score": 0.5522022247314453,
+        "connected_entities": [
+          "evidence base",
+          "sports medicine",
+          "quality",
+          "volume",
+          "increase"
+        ],
+        "graph_centrality": 1.1189704234885653,
+        "final_score": 0.5333756376485722
+      },
+      {
+        "chunk_id": "semantic::PMID:15388567::0",
+        "article_id": "PMID:15388567",
+        "text": "OBJECTIVE: To examine the evidence base of sports medicine research and assess how relevant and applicable it is to everyday practice.",
+        "vector_similarity": 0.8469858169555664,
+        "graph_distance": null,
+        "combined_score": 0.5928900718688964,
+        "connected_entities": [
+          "everyday",
+          "assess",
+          "evidence",
+          "research",
+          "practice",
+          "OBJECTIVE",
+          "relevant",
+          "sports medicine"
+        ],
+        "graph_centrality": 0.5934468726353055,
+        "final_score": 0.492896624035356
+      },
+      {
+        "chunk_id": "semantic::PMID:15388567::2",
+        "article_id": "PMID:15388567",
+        "text": "RESULTS: The most common topic was sports science, and very few studies related to the treatment of injuries and medical conditions.",
+        "vector_similarity": 0.8107655048370361,
+        "graph_distance": null,
+        "combined_score": 0.5675358533859253,
+        "connected_entities": [
+          "science",
+          "sports",
+          "studies",
+          "injuries",
+          "RESULTS",
+          "medical conditions",
+          "treatment"
+        ],
+        "graph_centrality": 0.0,
+        "final_score": 0.39727509737014766
+      }
+    ],
+    "answer_with_graph": "**Answer:**  \nThe relevance and applicability of sports medicine journals to practitioners and athletes are partially supported by the evidence but highlight significant gaps.  \n\n- **Relevance:** The objective of the study (Evidence 4) explicitly aimed to assess the relevance and applicability of sports medicine research to everyday practice. However, the results (Evidence 5) indicate that the most common topic in these journals is sports science, with very few studies addressing injury treatment or medical conditions. This suggests a focus on theoretical or non-clinical topics rather than practical applications for practitioners or athletes.  \n\n- **Applicability:** Evidence 2 and Evidence 3 emphasize a \"dearth of studies\" on diagnostic and treatment interventions, alongside a call for increased volume and quality of research. This implies that current sports medicine journals lack sufficient evidence to guide clinical decision-making or address real-world challenges faced by practitioners and athletes.  \n\n**Conclusion:** While sports medicine journals contribute to sports science knowledge, their relevance and applicability to clinical practice and athlete care are limited by insufficient research on diagnostic and therapeutic interventions. (Supported by Evidence 2, 3, 4, 5; article_id: PMID:15388567)"
+  },
+  {
+    "question": "Is there awareness of pharmaceutical expenditure in the reformed primary care system?",
+    "retrieved_without_graph": [
+      {
+        "chunk_id": "semantic::PMID:11334578::0",
+        "article_id": "PMID:11334578",
+        "text": "OBJECTIVE: To evaluate the effectiveness of feeding information on pharmacy back to primary care doctors in order to create awareness (knowledge) of pharmaceutical expenditure (PE).",
+        "vector_similarity": 0.8434724807739258,
+        "graph_distance": null,
+        "combined_score": 0.590430736541748,
+        "connected_entities": [
+          "evaluate",
+          "pharmaceutical expenditure",
+          "PE",
+          "knowledge",
+          "primary care doctors",
+          "feeding",
+          "awareness",
+          "effectiveness",
+          "Information",
+          "OBJECTIVE",
+          "pharmacy"
+        ]
+      },
+      {
+        "chunk_id": "semantic::SHA:25c10e7d1ecc::15",
+        "article_id": "SHA:25c10e7d1ecc",
+        "text": "thus pharmacoeconomical studies are needed to realize that government has to take initiative to provide insurance or reimbursement for the common people .",
+        "vector_similarity": 0.8000919818878174,
+        "graph_distance": null,
+        "combined_score": 0.5600643873214721,
+        "connected_entities": [
+          "pharmacoeconomical studies",
+          "reimbursement",
+          "government",
+          "initiative",
+          "People",
+          "insurance"
+        ]
+      },
+      {
+        "chunk_id": "semantic::SHA:173f4c6ade48::1",
+        "article_id": "SHA:173f4c6ade48",
+        "text": "in an era of increasing focus on costs in medical care",
+        "vector_similarity": 0.7915282249450684,
+        "graph_distance": null,
+        "combined_score": 0.5540697574615479,
+        "connected_entities": [
+          "increasing",
+          "medical care",
+          "era",
+          "costs"
+        ]
+      },
+      {
+        "chunk_id": "semantic::PMID:11334578::10",
+        "article_id": "PMID:11334578",
+        "text": "This poses a question over the efficacy of feed-back of pharmacy information in order to create this awareness.",
+        "vector_similarity": 0.7898852825164795,
+        "graph_distance": null,
+        "combined_score": 0.5529196977615356,
+        "connected_entities": [
+          "efficacy",
+          "Information",
+          "awareness",
+          "pharmacy",
+          "feed-back"
+        ]
+      },
+      {
+        "chunk_id": "semantic::SHA:1eaee4f21174::2",
+        "article_id": "SHA:1eaee4f21174",
+        "text": "factors influencing hospitalization and drug fees were also identified .",
+        "vector_similarity": 0.7735059261322021,
+        "graph_distance": null,
+        "combined_score": 0.5414541482925415,
+        "connected_entities": [
+          "hospitalization",
+          "drug fees",
+          "factors",
+          "identified"
+        ]
+      }
+    ],
+    "answer_without_graph": "The retrieved evidence indicates that there is a focus on creating awareness of pharmaceutical expenditure (PE) in primary care systems, but it does not explicitly confirm the current level of awareness. \n\n**Relevant evidence:**  \n- **Evidence 1 (PMID:11334578)** highlights an objective to evaluate the effectiveness of feeding pharmacy information back to doctors to *create awareness* of PE, suggesting a perceived gap in existing awareness.  \n- **Evidence 4 (PMID:11334578)** raises a question about the *efficacy* of feedback mechanisms to generate awareness, implying uncertainty about whether awareness already exists.  \n- **Evidence 2 (SHA:25c10e7d1ecc)** emphasizes the need for pharmacoeconomic studies to inform policy decisions, indirectly indicating that awareness or understanding of PE may be insufficient to guide systemic reforms.  \n\n**Conclusion:**  \nThe evidence does not explicitly confirm whether awareness of pharmaceutical expenditure exists in the reformed primary care system. Instead, it underscores efforts to *create* or *evaluate* awareness through feedback mechanisms and policy analysis. Thus, the presence of awareness remains *insufficiently addressed* in the provided context.",
+    "retrieved_with_graph": [
+      {
+        "chunk_id": "semantic::PMID:11334578::0",
+        "article_id": "PMID:11334578",
+        "text": "OBJECTIVE: To evaluate the effectiveness of feeding information on pharmacy back to primary care doctors in order to create awareness (knowledge) of pharmaceutical expenditure (PE).",
+        "vector_similarity": 0.8434724807739258,
+        "graph_distance": null,
+        "combined_score": 0.590430736541748,
+        "connected_entities": [
+          "evaluate",
+          "pharmaceutical expenditure",
+          "PE",
+          "knowledge",
+          "primary care doctors",
+          "feeding",
+          "awareness",
+          "effectiveness",
+          "Information",
+          "OBJECTIVE",
+          "pharmacy"
+        ],
+        "graph_centrality": 1.4028914951739517,
+        "final_score": 0.7133015155792237
+      },
+      {
+        "chunk_id": "semantic::SHA:25c10e7d1ecc::15",
+        "article_id": "SHA:25c10e7d1ecc",
+        "text": "thus pharmacoeconomical studies are needed to realize that government has to take initiative to provide insurance or reimbursement for the common people .",
+        "vector_similarity": 0.8000919818878174,
+        "graph_distance": null,
+        "combined_score": 0.5600643873214721,
+        "connected_entities": [
+          "pharmacoeconomical studies",
+          "reimbursement",
+          "government",
+          "initiative",
+          "People",
+          "insurance"
+        ],
+        "graph_centrality": 0.9612404689154856,
+        "final_score": 0.5976006266805861
+      },
+      {
+        "chunk_id": "semantic::PMID:11334578::10",
+        "article_id": "PMID:11334578",
+        "text": "This poses a question over the efficacy of feed-back of pharmacy information in order to create this awareness.",
+        "vector_similarity": 0.7898852825164795,
+        "graph_distance": null,
+        "combined_score": 0.5529196977615356,
+        "connected_entities": [
+          "efficacy",
+          "Information",
+          "awareness",
+          "pharmacy",
+          "feed-back"
+        ],
+        "graph_centrality": 0.9612404689154856,
+        "final_score": 0.5925993439886306
+      },
+      {
+        "chunk_id": "semantic::SHA:1eaee4f21174::2",
+        "article_id": "SHA:1eaee4f21174",
+        "text": "factors influencing hospitalization and drug fees were also identified .",
+        "vector_similarity": 0.7735059261322021,
+        "graph_distance": null,
+        "combined_score": 0.5414541482925415,
+        "connected_entities": [
+          "hospitalization",
+          "drug fees",
+          "factors",
+          "identified"
+        ],
+        "graph_centrality": 0.9612404689154856,
+        "final_score": 0.5845734593603347
+      },
+      {
+        "chunk_id": "semantic::SHA:173f4c6ade48::1",
+        "article_id": "SHA:173f4c6ade48",
+        "text": "in an era of increasing focus on costs in medical care",
+        "vector_similarity": 0.7915282249450684,
+        "graph_distance": null,
+        "combined_score": 0.5540697574615479,
+        "connected_entities": [
+          "increasing",
+          "medical care",
+          "era",
+          "costs"
+        ],
+        "graph_centrality": 0.0,
+        "final_score": 0.3878488302230835
+      }
+    ],
+    "answer_with_graph": "The evidence suggests that awareness of pharmaceutical expenditure (PE) in the reformed primary care system is insufficient and requires targeted interventions. \n\n**Retrieved Evidence:**  \n1. **Evidence 1 (PMID:11334578)** and **Evidence 3 (PMID:11334578)** indicate that there is a focus on evaluating whether feedback of pharmacy information to primary care doctors can create awareness of PE. This implies that current awareness levels may be inadequate, necessitating such interventions.  \n2. **Evidence 2 (SHA:25c10e7d1ecc)** highlights the need for pharmacoeconomic studies to inform policy decisions (e.g., government insurance/reimbursement), suggesting systemic gaps in understanding PE impacts.  \n3. **Evidence 4 (SHA:1eaee4f21174)** and **Evidence 5 (SHA:173f4c6ade48)** mention factors influencing drug fees and cost-focused medical care, which indirectly relate to awareness but do not explicitly confirm existing awareness levels.  \n\n**Conclusion:**  \nThe evidence does not directly confirm widespread awareness of PE in the reformed system. Instead, it underscores a lack of sufficient awareness, as evidenced by the need for feedback mechanisms (Evidence 1/3) and policy-driven pharmacoeconomic studies (Evidence 2). These findings support the conclusion that awareness is insufficient and requires further attention.  \n\n**Article Identifiers:**  \n- PMID:11334578, SHA:25c10e7d1ecc, SHA:1eaee4f21174, SHA:173f4c6ade48."
+  },
+  {
+    "question": "Rectal cancer threatening or affecting the prostatic plane: is partial prostatectomy oncologically adequate?",
+    "retrieved_without_graph": [
+      {
+        "chunk_id": "semantic::PMID:25735444::0",
+        "article_id": "PMID:25735444",
+        "text": "AIM: The management of rectal cancer threatening or affecting the prostatic plane is still under debate.",
+        "vector_similarity": 0.9177393913269043,
+        "graph_distance": null,
+        "combined_score": 0.6424175739288329,
+        "connected_entities": [
+          "management",
+          "AIM",
+          "prostatic plane",
+          "debate",
+          "rectal cancer",
+          "affecting"
+        ]
+      },
+      {
+        "chunk_id": "semantic::PMID:25735444::3",
+        "article_id": "PMID:25735444",
+        "text": "METHOD: A multicentre, retrospective study was conducted of patients with rectal cancer threatening or affecting the prostatic plane, but not the bladder, judged by magnetic resonance imaging (MRI).",
+        "vector_similarity": 0.8996212482452393,
+        "graph_distance": null,
+        "combined_score": 0.6297348737716675,
+        "connected_entities": [
+          "prostatic plane",
+          "patients",
+          "multicentre",
+          "retrospective study",
+          "MRI",
+          "affecting",
+          "bladder",
+          "magnetic resonance imaging",
+          "rectal cancer",
+          "METHOD"
+        ]
+      },
+      {
+        "chunk_id": "semantic::PMID:25735444::5",
+        "article_id": "PMID:25735444",
+        "text": "RESULTS: A consecutive series of 126 men with rectal cancer threatening (44) or affecting (82) the prostatic plane on preoperative staging and operated with local curative intent between 1998 and 2010 was analysed.",
+        "vector_similarity": 0.8992700576782227,
+        "graph_distance": null,
+        "combined_score": 0.6294890403747558,
+        "connected_entities": [
+          "affecting",
+          "operated",
+          "preoperative",
+          "staging",
+          "local",
+          "men",
+          "prostatic plane",
+          "consecutive",
+          "rectal cancer",
+          "analysed",
+          "RESULTS",
+          "series"
+        ]
+      },
+      {
+        "chunk_id": "semantic::PMID:25735444::12",
+        "article_id": "PMID:25735444",
+        "text": "In this group of patients partial prostatectomy seems to be oncologically safe.",
+        "vector_similarity": 0.8553352355957031,
+        "graph_distance": null,
+        "combined_score": 0.5987346649169921,
+        "connected_entities": [
+          "patients",
+          "prostatectomy",
+          "group",
+          "oncologically"
+        ]
+      },
+      {
+        "chunk_id": "semantic::PMID:25735444::11",
+        "article_id": "PMID:25735444",
+        "text": "In patients with preoperative prostatic infiltration, prostatic resection is necessary.",
+        "vector_similarity": 0.8063979148864746,
+        "graph_distance": null,
+        "combined_score": 0.5644785404205321,
+        "connected_entities": [
+          "prostatic resection",
+          "prostatic infiltration",
+          "patients",
+          "preoperative"
+        ]
+      }
+    ],
+    "answer_without_graph": "**Answer:**  \nBased on the evidence from the study (PMID:25735444):  \n1. **Partial prostatectomy appears oncologically safe** for rectal cancer threatening or affecting the prostatic plane, as indicated by the analysis of 126 patients operated between 1998 and 2010 (Evidence 4).  \n2. **Prostatic resection is necessary** in cases of preoperative prostatic infiltration (Evidence 5).  \n\nThe study suggests that partial prostatectomy may be adequate in selected cases, but the decision likely depends on the extent of tumor involvement (e.g., infiltration). However, the evidence does not explicitly address long-term oncological outcomes or compare partial prostatectomy to other surgical approaches.  \n\n**Note:** The findings are based on a retrospective analysis and may require further validation in prospective studies.",
+    "retrieved_with_graph": [
+      {
+        "chunk_id": "semantic::PMID:25735444::3",
+        "article_id": "PMID:25735444",
+        "text": "METHOD: A multicentre, retrospective study was conducted of patients with rectal cancer threatening or affecting the prostatic plane, but not the bladder, judged by magnetic resonance imaging (MRI).",
+        "vector_similarity": 0.8996212482452393,
+        "graph_distance": null,
+        "combined_score": 0.6297348737716675,
+        "connected_entities": [
+          "prostatic plane",
+          "patients",
+          "multicentre",
+          "retrospective study",
+          "MRI",
+          "affecting",
+          "bladder",
+          "magnetic resonance imaging",
+          "rectal cancer",
+          "METHOD"
+        ],
+        "graph_centrality": 1.1782251195518396,
+        "final_score": 0.7398396278587487
+      },
+      {
+        "chunk_id": "semantic::PMID:25735444::1",
+        "article_id": "PMID:25735444",
+        "text": "The role of preoperative chemo radiotherapy and the extent of prostatectomy seem to be key points in the treatment of these tumours.",
+        "vector_similarity": 0.6062730283371774,
+        "graph_distance": 1,
+        "combined_score": 0.6063503177498142,
+        "connected_entities": [
+          "prostatectomy"
+        ],
+        "graph_centrality": 1.1820659820447188,
+        "final_score": 0.72444522242487
+      },
+      {
+        "chunk_id": "semantic::PMID:25735444::12",
+        "article_id": "PMID:25735444",
+        "text": "In this group of patients partial prostatectomy seems to be oncologically safe.",
+        "vector_similarity": 0.8553352355957031,
+        "graph_distance": null,
+        "combined_score": 0.5987346649169921,
+        "connected_entities": [
+          "patients",
+          "prostatectomy",
+          "group",
+          "oncologically"
+        ],
+        "graph_centrality": 1.1820659820447188,
+        "final_score": 0.7191142654418945
+      },
+      {
+        "chunk_id": "semantic::PMID:25735444::0",
+        "article_id": "PMID:25735444",
+        "text": "AIM: The management of rectal cancer threatening or affecting the prostatic plane is still under debate.",
+        "vector_similarity": 0.9177393913269043,
+        "graph_distance": null,
+        "combined_score": 0.6424175739288329,
+        "connected_entities": [
+          "management",
+          "AIM",
+          "prostatic plane",
+          "debate",
+          "rectal cancer",
+          "affecting"
+        ],
+        "graph_centrality": 0.6319226304680754,
+        "final_score": 0.6100698035310022
+      },
+      {
+        "chunk_id": "semantic::PMID:25735444::5",
+        "article_id": "PMID:25735444",
+        "text": "RESULTS: A consecutive series of 126 men with rectal cancer threatening (44) or affecting (82) the prostatic plane on preoperative staging and operated with local curative intent between 1998 and 2010 was analysed.",
+        "vector_similarity": 0.8992700576782227,
+        "graph_distance": null,
+        "combined_score": 0.6294890403747558,
+        "connected_entities": [
+          "affecting",
+          "operated",
+          "preoperative",
+          "staging",
+          "local",
+          "men",
+          "prostatic plane",
+          "consecutive",
+          "rectal cancer",
+          "analysed",
+          "RESULTS",
+          "series"
+        ],
+        "graph_centrality": 0.6319226304680754,
+        "final_score": 0.6010198300431482
+      }
+    ],
+    "answer_with_graph": "**Answer:**  \nBased on the provided evidence:  \n1. **Partial prostatectomy appears to be oncologically safe** for rectal cancer threatening or affecting the prostatic plane, as stated in **Evidence 3 (PMID:25735444)**.  \n2. **Preoperative chemo-radiotherapy** and the **extent of prostatectomy** are emphasized as critical factors in treatment, per **Evidence 2 (PMID:25735444)**.  \n3. The **management of such cases remains under debate**, as noted in **Evidence 4 (PMID:25735444)**.  \n\nWhile the study (Evidence 5, PMID:25735444) analyzed 126 patients treated with local curative intent, **specific oncological outcomes** (e.g., recurrence rates, survival) are not detailed in the abstract. Thus, the conclusion about partial prostatectomy being \"oncologically adequate\" is supported by the safety claim in Evidence 3 but should be interpreted within the context of ongoing debate and the importance of adjunctive therapies.  \n\n**Note:** The evidence does not provide sufficient data to definitively confirm long-term oncological adequacy beyond the safety observation."
+  },
+  {
+    "question": "Is Acupuncture Efficacious for Treating Phonotraumatic Vocal Pathologies?",
+    "retrieved_without_graph": [
+      {
+        "chunk_id": "semantic::PMID:26298839::0",
+        "article_id": "PMID:26298839",
+        "text": "OBJECTIVES: To investigate the effectiveness of acupuncture in treating phonotraumatic vocal fold lesions. CONCLUSIONS: The findings showed that acupuncture of voice-related acupoints could bring about improvement in vocal function and healing of vocal fold lesions.",
+        "vector_similarity": 0.9347059726715088,
+        "graph_distance": null,
+        "combined_score": 0.6542941808700561,
+        "connected_entities": [
+          "investigate",
+          "voice-related acupoints",
+          "phonotraumatic vocal fold",
+          "healing",
+          "vocal function",
+          "effectiveness",
+          "vocal fold",
+          "findings",
+          "improvement",
+          "treating",
+          "lesions",
+          "OBJECTIVES",
+          "acupuncture"
+        ]
+      },
+      {
+        "chunk_id": "semantic::PMID:26298839::7",
+        "article_id": "PMID:26298839",
+        "text": "RESULTS: Significant improvement in vocal function, as indicated by the maximum fundamental frequency produced, and also perceived quality of life, were found in both the genuine and sham acupuncture groups, but not in the no-treatment group.",
+        "vector_similarity": 0.8593666553497314,
+        "graph_distance": null,
+        "combined_score": 0.601556658744812,
+        "connected_entities": [
+          "no-treatment group",
+          "vocal function",
+          "quality of life",
+          "acupuncture groups",
+          "maximum",
+          "RESULTS",
+          "fundamental frequency",
+          "sham",
+          "Significant",
+          "improvement",
+          "genuine"
+        ]
+      },
+      {
+        "chunk_id": "semantic::PMID:26298839::8",
+        "article_id": "PMID:26298839",
+        "text": "Structural (morphological) improvements were, however, only noticed in the genuine acupuncture group, which demonstrated a significant reduction in the size of the vocal fold lesions.",
+        "vector_similarity": 0.8530044555664062,
+        "graph_distance": null,
+        "combined_score": 0.5971031188964844,
+        "connected_entities": [
+          "morphological",
+          "vocal fold",
+          "size",
+          "lesions",
+          "improvements",
+          "genuine acupuncture",
+          "reduction",
+          "Structural",
+          "group"
+        ]
+      },
+      {
+        "chunk_id": "semantic::PMID:26298839::3",
+        "article_id": "PMID:26298839",
+        "text": "The genuine acupuncture group received needles puncturing nine voice-related acupoints for 30 minutes, two times a week for 6 weeks, whereas the sham acupuncture group received blunted needles stimulating the skin surface of the nine acupoints for the same frequency and duration.",
+        "vector_similarity": 0.808441162109375,
+        "graph_distance": null,
+        "combined_score": 0.5659088134765624,
+        "connected_entities": [
+          "acupoints",
+          "weeks",
+          "frequency",
+          "week",
+          "skin surface",
+          "voice-related acupoints",
+          "sham",
+          "group",
+          "genuine acupuncture",
+          "duration",
+          "acupuncture",
+          "minutes",
+          "needles"
+        ]
+      },
+      {
+        "chunk_id": "semantic::SHA:61029980ee71::6",
+        "article_id": "SHA:61029980ee71",
+        "text": "sa - am acupuncture treatment on als patients seems to be more effective in the early stages of the disease . as a pilot study of acupuncture on als patients , this study could be used as a basis for future research .",
+        "vector_similarity": 0.7989051342010498,
+        "graph_distance": null,
+        "combined_score": 0.5592335939407348,
+        "connected_entities": [
+          "patients",
+          "effective",
+          "research",
+          "acupuncture",
+          "pilot study",
+          "early stages",
+          "disease",
+          "treatment",
+          "study"
+        ]
+      }
+    ],
+    "answer_without_graph": "**Answer:**  \nAcupuncture shows potential efficacy for treating phonotraumatic vocal pathologies, but results are mixed and context-dependent.  \n\n- **Functional improvements**: Both genuine and sham acupuncture groups demonstrated significant enhancements in vocal function (e.g., maximum fundamental frequency) and perceived quality of life (Evidence 2). However, these improvements were not observed in the no-treatment group, suggesting a possible placebo effect or nonspecific benefits of the intervention.  \n- **Structural improvements**: Only the genuine acupuncture group exhibited morphological changes, such as reduced vocal fold lesion size (Evidence 3), indicating potential therapeutic effects on tissue healing.  \n- **Treatment protocol**: Genuine acupuncture involved stimulating nine voice-related acupoints with needles, while sham acupuncture used blunted needles on the same points (Evidence 4). This design helps differentiate specific acupuncture effects from nonspecific factors like tactile stimulation.  \n\n**Conclusion**: While the evidence (PMID:26298839) supports acupuncture\u2019s role in improving vocal function and structural healing, the sham group\u2019s functional improvements raise questions about the role of placebo or nonspecific mechanisms. Further research is needed to clarify acupuncture\u2019s specific efficacy versus placebo effects in this context.  \n\n**Note**: Evidence 5 (SHA:61029980ee71) pertains to ALS patients and is not directly relevant to phonotraumatic vocal pathologies.",
+    "retrieved_with_graph": [
+      {
+        "chunk_id": "semantic::PMID:26298839::7",
+        "article_id": "PMID:26298839",
+        "text": "RESULTS: Significant improvement in vocal function, as indicated by the maximum fundamental frequency produced, and also perceived quality of life, were found in both the genuine and sham acupuncture groups, but not in the no-treatment group.",
+        "vector_similarity": 0.8593666553497314,
+        "graph_distance": null,
+        "combined_score": 0.601556658744812,
+        "connected_entities": [
+          "no-treatment group",
+          "vocal function",
+          "quality of life",
+          "acupuncture groups",
+          "maximum",
+          "RESULTS",
+          "fundamental frequency",
+          "sham",
+          "Significant",
+          "improvement",
+          "genuine"
+        ],
+        "graph_centrality": 2.4798356023602772,
+        "final_score": 0.7210896611213684
+      },
+      {
+        "chunk_id": "semantic::PMID:26298839::5",
+        "article_id": "PMID:26298839",
+        "text": "One-hundred seventeen subjects completed the study (genuine acupuncture = 40; sham acupuncture = 43; and no treatment = 34), but only 84 of them had a complete set of vocal functions and quality of life measures (genuine acupuncture = 29; sham acupuncture = 33; and no-treatment = 22) and 42 of them with a complete set of endoscopic data (genuine acupuncture = 16; sham acupuncture = 15; and no treatment =",
+        "vector_similarity": 0.5870302793965049,
+        "graph_distance": 1,
+        "combined_score": 0.5928803934913435,
+        "connected_entities": [
+          "genuine acupuncture"
+        ],
+        "graph_centrality": 2.458679960368823,
+        "final_score": 0.712456955547333
+      },
+      {
+        "chunk_id": "semantic::PMID:26298839::3",
+        "article_id": "PMID:26298839",
+        "text": "The genuine acupuncture group received needles puncturing nine voice-related acupoints for 30 minutes, two times a week for 6 weeks, whereas the sham acupuncture group received blunted needles stimulating the skin surface of the nine acupoints for the same frequency and duration.",
+        "vector_similarity": 0.808441162109375,
+        "graph_distance": null,
+        "combined_score": 0.5659088134765624,
+        "connected_entities": [
+          "acupoints",
+          "weeks",
+          "frequency",
+          "week",
+          "skin surface",
+          "voice-related acupoints",
+          "sham",
+          "group",
+          "genuine acupuncture",
+          "duration",
+          "acupuncture",
+          "minutes",
+          "needles"
+        ],
+        "graph_centrality": 2.3162981336186452,
+        "final_score": 0.6763520996445345
+      },
+      {
+        "chunk_id": "semantic::PMID:26298839::0",
+        "article_id": "PMID:26298839",
+        "text": "OBJECTIVES: To investigate the effectiveness of acupuncture in treating phonotraumatic vocal fold lesions. CONCLUSIONS: The findings showed that acupuncture of voice-related acupoints could bring about improvement in vocal function and healing of vocal fold lesions.",
+        "vector_similarity": 0.9347059726715088,
+        "graph_distance": null,
+        "combined_score": 0.6542941808700561,
+        "connected_entities": [
+          "investigate",
+          "voice-related acupoints",
+          "phonotraumatic vocal fold",
+          "healing",
+          "vocal function",
+          "effectiveness",
+          "vocal fold",
+          "findings",
+          "improvement",
+          "treating",
+          "lesions",
+          "OBJECTIVES",
+          "acupuncture"
+        ],
+        "graph_centrality": 1.4185227639471067,
+        "final_score": 0.6296127979593386
+      },
+      {
+        "chunk_id": "semantic::PMID:26298839::8",
+        "article_id": "PMID:26298839",
+        "text": "Structural (morphological) improvements were, however, only noticed in the genuine acupuncture group, which demonstrated a significant reduction in the size of the vocal fold lesions.",
+        "vector_similarity": 0.8530044555664062,
+        "graph_distance": null,
+        "combined_score": 0.5971031188964844,
+        "connected_entities": [
+          "morphological",
+          "vocal fold",
+          "size",
+          "lesions",
+          "improvements",
+          "genuine acupuncture",
+          "reduction",
+          "Structural",
+          "group"
+        ],
+        "graph_centrality": 0.5493761468672401,
+        "final_score": 0.48443338085826315
+      }
+    ],
+    "answer_with_graph": "**Answer:**  \nThe evidence from the study (PMID:26298839) suggests that acupuncture may have some efficacy for treating phonotraumatic vocal pathologies, but the results are nuanced:  \n\n1. **Functional Improvements:** Both the **genuine acupuncture** and **sham acupuncture** groups showed significant improvements in vocal function (measured by maximum fundamental frequency) and perceived quality of life, compared to the no-treatment group (Evidence 1). This indicates that placebo effects or nonspecific factors may contribute to functional outcomes.  \n\n2. **Structural Improvements:** Only the **genuine acupuncture group** demonstrated significant structural (morphological) improvements, such as reduced vocal fold lesion size (Evidence 5). This suggests that real acupuncture may have a specific therapeutic effect on tissue healing.  \n\n3. **Study Design and Limitations:** The study used a sham acupuncture control (blunted needles stimulating skin surface) and a no-treatment group. While the sample size was 117 participants, only 84 had complete data (Evidence 2), which may limit statistical power. The conclusions (Evidence 4) state that acupuncture improved vocal function and healing, but the functional improvements observed in both real and sham groups complicate interpretations of acupuncture's specificity.  \n\n**Conclusion:** Acupuncture may improve structural vocal fold lesions and functional outcomes, but the role of placebo effects cannot be entirely ruled out. The evidence supports **some efficacy**, particularly for structural healing, but further research is needed to isolate acupuncture-specific mechanisms.  \n\n**Note:** The study does not provide sufficient evidence to definitively conclude acupuncture's efficacy beyond structural improvements, given the overlap in functional outcomes between real and sham groups."
+  },
+  {
+    "question": "Gender difference in survival of resected non-small cell lung cancer: histology-related phenomenon?",
+    "retrieved_without_graph": [
+      {
+        "chunk_id": "semantic::PMID:19327500::0",
+        "article_id": "PMID:19327500",
+        "text": "OBJECTIVE: It remains controversial whether there is a gender difference in survival of patients with resected non-small cell lung cancer.",
+        "vector_similarity": 0.9606091976165771,
+        "graph_distance": null,
+        "combined_score": 0.672426438331604,
+        "connected_entities": [
+          "gender difference",
+          "resected",
+          "OBJECTIVE",
+          "non-small cell lung cancer",
+          "survival",
+          "patients"
+        ]
+      },
+      {
+        "chunk_id": "semantic::PMID:19327500::10",
+        "article_id": "PMID:19327500",
+        "text": "A gender difference in survival was observed only in the adenocarcinoma subset, suggesting pathobiology in adenocarcinoma in women might be different from that of men.",
+        "vector_similarity": 0.8589582443237305,
+        "graph_distance": null,
+        "combined_score": 0.6012707710266113,
+        "connected_entities": [
+          "adenocarcinoma",
+          "survival",
+          "pathobiology",
+          "men",
+          "gender difference",
+          "women"
+        ]
+      },
+      {
+        "chunk_id": "semantic::PMID:19327500::1",
+        "article_id": "PMID:19327500",
+        "text": "METHODS: We retrospectively analyzed 2770 patients (1689 men and 1081 women) with non-small cell lung cancer who underwent pulmonary resection between 1995 and 2005 at the National Cancer Center Hospital, Tokyo.",
+        "vector_similarity": 0.8437869548797607,
+        "graph_distance": null,
+        "combined_score": 0.5906508684158325,
+        "connected_entities": [
+          "Tokyo",
+          "pulmonary resection",
+          "non-small cell lung cancer",
+          "retrospectively",
+          "patients",
+          "women",
+          "men",
+          "METHODS",
+          "National Cancer Center Hospital"
+        ]
+      },
+      {
+        "chunk_id": "semantic::PMID:19327500::7",
+        "article_id": "PMID:19327500",
+        "text": "In non-adenocarcinoma, there was no significant gender difference in survival in pathologic stage I (P = .313) or pathologic stage II or higher (P = .770).",
+        "vector_similarity": 0.8422496318817139,
+        "graph_distance": null,
+        "combined_score": 0.5895747423171996,
+        "connected_entities": [
+          "survival",
+          "pathologic stage I",
+          "higher",
+          "non-adenocarcinoma",
+          "pathologic stage II",
+          "gender difference"
+        ]
+      },
+      {
+        "chunk_id": "semantic::PMID:19327500::2",
+        "article_id": "PMID:19327500",
+        "text": "A gender difference in survival was studied in all patients, in those divided according to histology or pathologic stage, and in propensity-matched gender pairs.",
+        "vector_similarity": 0.8391492366790771,
+        "graph_distance": null,
+        "combined_score": 0.587404465675354,
+        "connected_entities": [
+          "patients",
+          "histology",
+          "propensity-matched gender",
+          "survival",
+          "gender difference",
+          "pathologic stage"
+        ]
+      }
+    ],
+    "answer_without_graph": "**Answer:**  \nThe study indicates that a gender difference in survival for resected non-small cell lung cancer (NSCLC) is **histology-related**. Specifically:  \n- A gender survival difference was observed **only in adenocarcinoma subtypes** (Evidence 2), suggesting distinct pathobiological mechanisms in men and women for this histology.  \n- In **non-adenocarcinoma subtypes** (e.g., squamous cell carcinoma), no significant gender survival difference was found across pathologic stages I\u2013II or higher (Evidence 4).  \n- The analysis included stratification by histology and pathologic stage, with propensity-matched comparisons (Evidence 5).  \n\nThese findings support the hypothesis that gender-related survival differences in NSCLC are **specific to adenocarcinoma** rather than being a general phenomenon across all NSCLC subtypes. However, the study\u2019s conclusions are based on data from 1995\u20132005 (PMID:19327500), and further research may refine these associations.  \n\n**Key evidence:**  \n- Evidence 2 (adenocarcinoma subset difference).  \n- Evidence 4 (no difference in non-adenocarcinoma).  \n- Evidence 5 (histology-stratified analysis).",
+    "retrieved_with_graph": [
+      {
+        "chunk_id": "semantic::PMID:19327500::1",
+        "article_id": "PMID:19327500",
+        "text": "METHODS: We retrospectively analyzed 2770 patients (1689 men and 1081 women) with non-small cell lung cancer who underwent pulmonary resection between 1995 and 2005 at the National Cancer Center Hospital, Tokyo.",
+        "vector_similarity": 0.8437869548797607,
+        "graph_distance": null,
+        "combined_score": 0.5906508684158325,
+        "connected_entities": [
+          "Tokyo",
+          "pulmonary resection",
+          "non-small cell lung cancer",
+          "retrospectively",
+          "patients",
+          "women",
+          "men",
+          "METHODS",
+          "National Cancer Center Hospital"
+        ],
+        "graph_centrality": 2.1736449747820346,
+        "final_score": 0.7134556078910828
+      },
+      {
+        "chunk_id": "semantic::PMID:19327500::7",
+        "article_id": "PMID:19327500",
+        "text": "In non-adenocarcinoma, there was no significant gender difference in survival in pathologic stage I (P = .313) or pathologic stage II or higher (P = .770).",
+        "vector_similarity": 0.8422496318817139,
+        "graph_distance": null,
+        "combined_score": 0.5895747423171996,
+        "connected_entities": [
+          "survival",
+          "pathologic stage I",
+          "higher",
+          "non-adenocarcinoma",
+          "pathologic stage II",
+          "gender difference"
+        ],
+        "graph_centrality": 1.8445425214324187,
+        "final_score": 0.6672805800323972
+      },
+      {
+        "chunk_id": "semantic::PMID:19327500::2",
+        "article_id": "PMID:19327500",
+        "text": "A gender difference in survival was studied in all patients, in those divided according to histology or pathologic stage, and in propensity-matched gender pairs.",
+        "vector_similarity": 0.8391492366790771,
+        "graph_distance": null,
+        "combined_score": 0.587404465675354,
+        "connected_entities": [
+          "patients",
+          "histology",
+          "propensity-matched gender",
+          "survival",
+          "gender difference",
+          "pathologic stage"
+        ],
+        "graph_centrality": 1.4028914951739517,
+        "final_score": 0.6048060282566815
+      },
+      {
+        "chunk_id": "semantic::PMID:19327500::0",
+        "article_id": "PMID:19327500",
+        "text": "OBJECTIVE: It remains controversial whether there is a gender difference in survival of patients with resected non-small cell lung cancer.",
+        "vector_similarity": 0.9606091976165771,
+        "graph_distance": null,
+        "combined_score": 0.672426438331604,
+        "connected_entities": [
+          "gender difference",
+          "resected",
+          "OBJECTIVE",
+          "non-small cell lung cancer",
+          "survival",
+          "patients"
+        ],
+        "graph_centrality": 0.6321380155658697,
+        "final_score": 0.5579443113999905
+      },
+      {
+        "chunk_id": "semantic::PMID:19327500::10",
+        "article_id": "PMID:19327500",
+        "text": "A gender difference in survival was observed only in the adenocarcinoma subset, suggesting pathobiology in adenocarcinoma in women might be different from that of men.",
+        "vector_similarity": 0.8589582443237305,
+        "graph_distance": null,
+        "combined_score": 0.6012707710266113,
+        "connected_entities": [
+          "adenocarcinoma",
+          "survival",
+          "pathobiology",
+          "men",
+          "gender difference",
+          "women"
+        ],
+        "graph_centrality": 0.9612404689154856,
+        "final_score": 0.5535570838761381
+      }
+    ],
+    "answer_with_graph": "The study investigated whether gender differences in survival after resection of non-small cell lung cancer (NSCLC) are related to histology. Key findings include:  \n- **No gender survival difference** was observed in **non-adenocarcinoma** subtypes across pathologic stages I\u2013II or higher (P = .313 and P = .770) [Evidence 2].  \n- A **gender survival difference** was **only observed in adenocarcinoma** (a specific histology subtype), suggesting distinct pathobiological mechanisms in men and women for this histology [Evidence 5].  \n- The analysis included stratification by histology and pathologic stage, with propensity-matched comparisons [Evidence 3].  \n\n**Conclusion**: The gender survival difference in resected NSCLC appears to be a **histology-related phenomenon**, specifically evident in adenocarcinoma but not in other NSCLC subtypes. This is supported by the study (PMID:19327500).  \n\n**Note**: The overall survival difference across all NSCLC histologies was not explicitly quantified, but the histology-specific findings strongly imply a histology-related mechanism."
+  },
+  {
+    "question": "Are normally sighted, visually impaired, and blind pedestrians accurate and reliable at making street crossing decisions?",
+    "retrieved_without_graph": [
+      {
+        "chunk_id": "semantic::PMID:22427593::1",
+        "article_id": "PMID:22427593",
+        "text": "CONCLUSIONS: Our data suggested that visually impaired pedestrians can make accurate and reliable street crossing decisions like those of normally sighted pedestrians.",
+        "vector_similarity": 0.9599180221557617,
+        "graph_distance": null,
+        "combined_score": 0.6719426155090331,
+        "connected_entities": [
+          "pedestrians",
+          "normally sighted",
+          "street crossing",
+          "impaired",
+          "CONCLUSIONS",
+          "decisions",
+          "data",
+          "visually",
+          "accurate"
+        ]
+      },
+      {
+        "chunk_id": "semantic::PMID:22427593::0",
+        "article_id": "PMID:22427593",
+        "text": "PURPOSE: The purpose of this study is to measure the accuracy and reliability of normally sighted, visually impaired, and blind pedestrians at making street crossing decisions using visual and/or auditory information. RESULTS: We found that normally sighted and visually impaired pedestrians were accurate and reliable in their street crossing decision-making ability when using either vision plus hearing or vision only (P > 0.05).",
+        "vector_similarity": 0.9464883804321289,
+        "graph_distance": null,
+        "combined_score": 0.6625418663024902,
+        "connected_entities": [
+          "sighted",
+          "decision-making ability",
+          "study",
+          "PURPOSE",
+          "vision",
+          "measure",
+          "decisions",
+          "visually",
+          "accurate",
+          "reliability",
+          "accuracy",
+          "vision plus",
+          "impaired",
+          "hearing",
+          "visual",
+          "pedestrians",
+          "blind",
+          "street",
+          "auditory information",
+          "normally sighted"
+        ]
+      },
+      {
+        "chunk_id": "semantic::PMID:22427593::6",
+        "article_id": "PMID:22427593",
+        "text": "Compared to either the normally sighted (P = 0.018) or visually impaired subjects (P = 0.019), blind subjects were the least accurate with their street crossing decisions under the hearing only condition.",
+        "vector_similarity": 0.876615047454834,
+        "graph_distance": null,
+        "combined_score": 0.6136305332183838,
+        "connected_entities": [
+          "street crossing",
+          "decisions",
+          "condition",
+          "hearing",
+          "Compared",
+          "normally sighted",
+          "visually impaired subjects",
+          "blind subjects",
+          "accurate"
+        ]
+      },
+      {
+        "chunk_id": "semantic::PMID:22427593::4",
+        "article_id": "PMID:22427593",
+        "text": "Accuracy and reliability in street crossing decision-making were calculated for each subject under each sensory condition.",
+        "vector_similarity": 0.8470158576965332,
+        "graph_distance": null,
+        "combined_score": 0.5929111003875732,
+        "connected_entities": [
+          "sensory condition",
+          "subject",
+          "calculated",
+          "reliability",
+          "accuracy",
+          "street crossing decision-making"
+        ]
+      },
+      {
+        "chunk_id": "semantic::PMID:22427593::8",
+        "article_id": "PMID:22427593",
+        "text": "Our finding that blind pedestrians performed significantly worse than either the normally sighted or visually impaired subjects under the hearing only condition suggested that they may benefit from training to improve their detection ability and/or interpretation of vehicular gap times.",
+        "vector_similarity": 0.8349292278289795,
+        "graph_distance": null,
+        "combined_score": 0.5844504594802856,
+        "connected_entities": [
+          "ability",
+          "subjects",
+          "gap times",
+          "vehicular",
+          "hearing",
+          "interpretation",
+          "normally sighted",
+          "blind",
+          "detection",
+          "training",
+          "impaired",
+          "condition",
+          "visually",
+          "pedestrians"
+        ]
+      }
+    ],
+    "answer_without_graph": "**Answer:**  \nBased on the provided evidence:  \n- **Normally sighted** and **visually impaired** pedestrians demonstrated **accuracy and reliability** in street crossing decisions under conditions involving **vision only** or **vision plus hearing** (Evidence 2, 1).  \n- **Blind** pedestrians showed **significantly lower accuracy** under **hearing-only conditions** compared to normally sighted or visually impaired individuals (Evidence 3, 5).  \n\n**Key findings:**  \n1. Visually impaired pedestrians performed similarly to normally sighted pedestrians in decision-making accuracy (Evidence 1).  \n2. Blind pedestrians were the least accurate under hearing-only conditions (Evidence 3).  \n3. Accuracy and reliability were evaluated across sensory conditions (Evidence 4).  \n\n**Conclusion:**  \nNormally sighted and visually impaired pedestrians are generally accurate and reliable in street crossing decisions. However, blind pedestrians exhibit reduced accuracy, particularly when relying solely on auditory cues. These results highlight the importance of sensory conditions and potential training needs for blind pedestrians (Evidence 5).  \n\n**Article Identifier:** PMID:22427593.",
+    "retrieved_with_graph": [
+      {
+        "chunk_id": "semantic::PMID:22427593::0",
+        "article_id": "PMID:22427593",
+        "text": "PURPOSE: The purpose of this study is to measure the accuracy and reliability of normally sighted, visually impaired, and blind pedestrians at making street crossing decisions using visual and/or auditory information. RESULTS: We found that normally sighted and visually impaired pedestrians were accurate and reliable in their street crossing decision-making ability when using either vision plus hearing or vision only (P > 0.05).",
+        "vector_similarity": 0.9464883804321289,
+        "graph_distance": null,
+        "combined_score": 0.6625418663024902,
+        "connected_entities": [
+          "sighted",
+          "decision-making ability",
+          "study",
+          "PURPOSE",
+          "vision",
+          "measure",
+          "decisions",
+          "visually",
+          "accurate",
+          "reliability",
+          "accuracy",
+          "vision plus",
+          "impaired",
+          "hearing",
+          "visual",
+          "pedestrians",
+          "blind",
+          "street",
+          "auditory information",
+          "normally sighted"
+        ],
+        "graph_centrality": 2.777717934563486,
+        "final_score": 0.7637793064117432
+      },
+      {
+        "chunk_id": "semantic::PMID:22427593::3",
+        "article_id": "PMID:22427593",
+        "text": "Safety ratings were collected from 12 normally sighted, 10 visually impaired, and 10 blind subjects for eight different gap times under three sensory conditions: (1) visual plus auditory information, (2) visual information only, and (3) auditory information only.",
+        "vector_similarity": 0.597629550240526,
+        "graph_distance": 1,
+        "combined_score": 0.6002998830821582,
+        "connected_entities": [
+          "auditory information",
+          "normally sighted",
+          "blind subjects"
+        ],
+        "graph_centrality": 1.94640786957332,
+        "final_score": 0.630426496884306
+      },
+      {
+        "chunk_id": "semantic::PMID:22427593::6",
+        "article_id": "PMID:22427593",
+        "text": "Compared to either the normally sighted (P = 0.018) or visually impaired subjects (P = 0.019), blind subjects were the least accurate with their street crossing decisions under the hearing only condition.",
+        "vector_similarity": 0.876615047454834,
+        "graph_distance": null,
+        "combined_score": 0.6136305332183838,
+        "connected_entities": [
+          "street crossing",
+          "decisions",
+          "condition",
+          "hearing",
+          "Compared",
+          "normally sighted",
+          "visually impaired subjects",
+          "blind subjects",
+          "accurate"
+        ],
+        "graph_centrality": 1.5260609277419006,
+        "final_score": 0.5943595042178169
+      },
+      {
+        "chunk_id": "semantic::PMID:22427593::1",
+        "article_id": "PMID:22427593",
+        "text": "CONCLUSIONS: Our data suggested that visually impaired pedestrians can make accurate and reliable street crossing decisions like those of normally sighted pedestrians.",
+        "vector_similarity": 0.9599180221557617,
+        "graph_distance": null,
+        "combined_score": 0.6719426155090331,
+        "connected_entities": [
+          "pedestrians",
+          "normally sighted",
+          "street crossing",
+          "impaired",
+          "CONCLUSIONS",
+          "decisions",
+          "data",
+          "visually",
+          "accurate"
+        ],
+        "graph_centrality": 1.1279833538509665,
+        "final_score": 0.5921846576123444
+      },
+      {
+        "chunk_id": "semantic::PMID:22427593::4",
+        "article_id": "PMID:22427593",
+        "text": "Accuracy and reliability in street crossing decision-making were calculated for each subject under each sensory condition.",
+        "vector_similarity": 0.8470158576965332,
+        "graph_distance": null,
+        "combined_score": 0.5929111003875732,
+        "connected_entities": [
+          "sensory condition",
+          "subject",
+          "calculated",
+          "reliability",
+          "accuracy",
+          "street crossing decision-making"
+        ],
+        "graph_centrality": 1.4028914951739517,
+        "final_score": 0.5665533159339045
+      }
+    ],
+    "answer_with_graph": "**Answer:**  \nNormally sighted and visually impaired pedestrians demonstrated accuracy and reliability in street crossing decisions under conditions involving visual information alone or combined with auditory input (P > 0.05, as per Evidence 1 and Evidence 4). However, blind pedestrians showed reduced accuracy compared to normally sighted and visually impaired individuals under auditory-only conditions (Evidence 3). The study did not explicitly address the reliability of blind pedestrians under all sensory conditions, but their accuracy was found to be lower in specific scenarios. Thus, while normally sighted and visually impaired pedestrians are generally accurate and reliable, blind pedestrians' performance depends on the sensory conditions available (e.g., auditory-only vs. combined sensory input).  \n\n**Key Evidence:**  \n- **Evidence 1**: Normally sighted and visually impaired pedestrians were accurate and reliable (P > 0.05).  \n- **Evidence 3**: Blind pedestrians were less accurate than normally sighted and visually impaired under auditory-only conditions.  \n- **Evidence 4**: Visually impaired pedestrians can make decisions as accurate and reliable as normally sighted individuals.  \n\n**Note:** The study did not provide sufficient data to assess the reliability of blind pedestrians under all conditions, only their accuracy under specific sensory scenarios."
+  },
+  {
+    "question": "Orthostatic myoclonus: an underrecognized cause of unsteadiness?",
+    "retrieved_without_graph": [
+      {
+        "chunk_id": "semantic::PMID:23916653::0",
+        "article_id": "PMID:23916653",
+        "text": "BACKGROUND AND PURPOSE: Recently, orthostatic myoclonus (OM) has been suggested as a cause of gait impairment and unsteadiness in neurodegenerative diseases. CONCLUSIONS: Orthostatic myoclonus is often underdiagnosed and can be considered a possible cause of unsteadiness in subjects with neurodegenerative diseases.",
+        "vector_similarity": 0.9273340702056885,
+        "graph_distance": null,
+        "combined_score": 0.6491338491439819,
+        "connected_entities": [
+          "unsteadiness",
+          "orthostatic myoclonus",
+          "OM",
+          "neurodegenerative diseases",
+          "gait impairment",
+          "underdiagnosed",
+          "subjects"
+        ]
+      },
+      {
+        "chunk_id": "semantic::PMID:23916653::1",
+        "article_id": "PMID:23916653",
+        "text": "The aim of this study was to investigate the frequency of orthostatic myoclonus, its clinical characteristics and the underlying associated neurological disorders.",
+        "vector_similarity": 0.9016790390014648,
+        "graph_distance": null,
+        "combined_score": 0.6311753273010253,
+        "connected_entities": [
+          "orthostatic",
+          "investigate",
+          "study",
+          "myoclonus",
+          "frequency",
+          "clinical characteristics",
+          "neurological disorders"
+        ]
+      },
+      {
+        "chunk_id": "semantic::PMID:23916653::8",
+        "article_id": "PMID:23916653",
+        "text": "Although four subjects showed improvement of orthostatic myoclonus with antimyoclonic treatment, the follow-up was not systematic enough to evaluate their therapeutic effect on OM.",
+        "vector_similarity": 0.8365039825439453,
+        "graph_distance": null,
+        "combined_score": 0.5855527877807617,
+        "connected_entities": [
+          "therapeutic effect",
+          "follow-up",
+          "subjects",
+          "orthostatic",
+          "improvement",
+          "antimyoclonic treatment",
+          "OM",
+          "myoclonus",
+          "evaluate",
+          "systematic"
+        ]
+      },
+      {
+        "chunk_id": "semantic::PMID:23916653::5",
+        "article_id": "PMID:23916653",
+        "text": "All patients with OM complained about unsteadiness during orthostatism and/or during gait.",
+        "vector_similarity": 0.8066015243530273,
+        "graph_distance": null,
+        "combined_score": 0.5646210670471191,
+        "connected_entities": [
+          "orthostatism",
+          "gait",
+          "complained",
+          "OM",
+          "patients",
+          "unsteadiness"
+        ]
+      },
+      {
+        "chunk_id": "semantic::SHA:b0cdd390722c::4",
+        "article_id": "SHA:b0cdd390722c",
+        "text": "a palatal myoclonus was not observed .",
+        "vector_similarity": 0.7751731872558594,
+        "graph_distance": null,
+        "combined_score": 0.5426212310791015,
+        "connected_entities": [
+          "palatal myoclonus"
+        ]
+      }
+    ],
+    "answer_without_graph": "**Answer:**  \nOrthostatic myoclonus (OM) is indeed presented as an underrecognized cause of unsteadiness, supported by the following evidence:  \n1. **Evidence 1 (PMID:23916653)** explicitly states that OM is \"often underdiagnosed\" and \"can be considered a possible cause of unsteadiness in subjects with neurodegenerative diseases.\"  \n2. **Evidence 4 (PMID:23916653)** notes that all patients with OM reported unsteadiness during orthostatism or gait, directly linking OM to unsteadiness.  \n3. **Evidence 2 (PMID:23916653)** highlights the study\u2019s focus on investigating OM\u2019s frequency and clinical characteristics, implying limited prior recognition of the condition.  \n\nWhile **Evidence 3 (PMID:23916653)** mentions partial improvement with antimyoclonic treatment, the lack of systematic follow-up limits conclusions about therapeutic efficacy. **Evidence 5 (SHA:b0cdd390722c)** is unrelated to the question.  \n\n**Conclusion:** The abstracts collectively indicate that OM is an underrecognized cause of unsteadiness, particularly in neurodegenerative contexts, though further systematic studies are needed to confirm its prevalence and diagnostic criteria.  \n\n**Article identifiers:** PMID:23916653, SHA:b0cdd390722c.",
+    "retrieved_with_graph": [
+      {
+        "chunk_id": "semantic::PMID:23916653::0",
+        "article_id": "PMID:23916653",
+        "text": "BACKGROUND AND PURPOSE: Recently, orthostatic myoclonus (OM) has been suggested as a cause of gait impairment and unsteadiness in neurodegenerative diseases. CONCLUSIONS: Orthostatic myoclonus is often underdiagnosed and can be considered a possible cause of unsteadiness in subjects with neurodegenerative diseases.",
+        "vector_similarity": 0.9273340702056885,
+        "graph_distance": null,
+        "combined_score": 0.6491338491439819,
+        "connected_entities": [
+          "unsteadiness",
+          "orthostatic myoclonus",
+          "OM",
+          "neurodegenerative diseases",
+          "gait impairment",
+          "underdiagnosed",
+          "subjects"
+        ],
+        "graph_centrality": 2.1125528381142815,
+        "final_score": 0.7543936944007873
+      },
+      {
+        "chunk_id": "semantic::PMID:23916653::8",
+        "article_id": "PMID:23916653",
+        "text": "Although four subjects showed improvement of orthostatic myoclonus with antimyoclonic treatment, the follow-up was not systematic enough to evaluate their therapeutic effect on OM.",
+        "vector_similarity": 0.8365039825439453,
+        "graph_distance": null,
+        "combined_score": 0.5855527877807617,
+        "connected_entities": [
+          "therapeutic effect",
+          "follow-up",
+          "subjects",
+          "orthostatic",
+          "improvement",
+          "antimyoclonic treatment",
+          "OM",
+          "myoclonus",
+          "evaluate",
+          "systematic"
+        ],
+        "graph_centrality": 1.716293302340949,
+        "final_score": 0.6536148153904651
+      },
+      {
+        "chunk_id": "semantic::PMID:23916653::5",
+        "article_id": "PMID:23916653",
+        "text": "All patients with OM complained about unsteadiness during orthostatism and/or during gait.",
+        "vector_similarity": 0.8066015243530273,
+        "graph_distance": null,
+        "combined_score": 0.5646210670471191,
+        "connected_entities": [
+          "orthostatism",
+          "gait",
+          "complained",
+          "OM",
+          "patients",
+          "unsteadiness"
+        ],
+        "graph_centrality": 1.134881178492089,
+        "final_score": 0.5563972738080669
+      },
+      {
+        "chunk_id": "semantic::PMID:23916653::1",
+        "article_id": "PMID:23916653",
+        "text": "The aim of this study was to investigate the frequency of orthostatic myoclonus, its clinical characteristics and the underlying associated neurological disorders.",
+        "vector_similarity": 0.9016790390014648,
+        "graph_distance": null,
+        "combined_score": 0.6311753273010253,
+        "connected_entities": [
+          "orthostatic",
+          "investigate",
+          "study",
+          "myoclonus",
+          "frequency",
+          "clinical characteristics",
+          "neurological disorders"
+        ],
+        "graph_centrality": 0.6478386617484887,
+        "final_score": 0.5338211847318466
+      },
+      {
+        "chunk_id": "semantic::SHA:b0cdd390722c::4",
+        "article_id": "SHA:b0cdd390722c",
+        "text": "a palatal myoclonus was not observed .",
+        "vector_similarity": 0.7751731872558594,
+        "graph_distance": null,
+        "combined_score": 0.5426212310791015,
+        "connected_entities": [
+          "palatal myoclonus"
+        ],
+        "graph_centrality": 0.9612404689154856,
+        "final_score": 0.5163389697103957
+      }
+    ],
+    "answer_with_graph": "**Answer:**  \nOrthostatic myoclonus (OM) is described in the literature as a potential underrecognized cause of unsteadiness, particularly in patients with neurodegenerative diseases. Evidence from the retrieved abstracts supports this claim:  \n- **Evidence 1** states that OM has been \"suggested as a cause of gait impairment and unsteadiness in neurodegenerative diseases\" and concludes that OM is \"often underdiagnosed\" and \"can be considered a possible cause of unsteadiness\" in such patients.  \n- **Evidence 3** notes that all patients with OM reported unsteadiness during orthostatism or gait, directly linking OM to unsteadiness.  \n- **Evidence 4** highlights the study's aim to investigate OM's frequency and clinical characteristics, implying gaps in recognition.  \n\nHowever, **evidence 2** notes that while some patients showed improvement with antimyoclonic treatment, the follow-up was insufficient to evaluate therapeutic effects on OM. **Evidence 5** is unrelated to the question.  \n\n**Conclusion:** The available evidence (PMID:23916653) indicates that OM is an underrecognized cause of unsteadiness, particularly in neurodegenerative conditions, though further systematic studies are needed to confirm its prevalence and therapeutic efficacy."
+  },
+  {
+    "question": "Do symptoms matter when considering patients for phase I clinical trials?",
+    "retrieved_without_graph": [
+      {
+        "chunk_id": "semantic::SHA:f6a32d11986d::15",
+        "article_id": "SHA:f6a32d11986d",
+        "text": "phase i clinical",
+        "vector_similarity": 0.7884612083435059,
+        "graph_distance": null,
+        "combined_score": 0.551922845840454,
+        "connected_entities": [
+          "clinical",
+          "phase"
+        ]
+      },
+      {
+        "chunk_id": "semantic::SHA:b7d3a6a0695d::8",
+        "article_id": "SHA:b7d3a6a0695d",
+        "text": "levels of the subjects were assessed before and after phase i cdp treatment .",
+        "vector_similarity": 0.7732398509979248,
+        "graph_distance": null,
+        "combined_score": 0.5412678956985473,
+        "connected_entities": [
+          "subjects",
+          "levels",
+          "assessed",
+          "phase",
+          "treatment"
+        ]
+      },
+      {
+        "chunk_id": "semantic::SHA:ae3d301ff3c7::18",
+        "article_id": "SHA:ae3d301ff3c7",
+        "text": "chronic phase , while one patient was",
+        "vector_similarity": 0.7534825801849365,
+        "graph_distance": null,
+        "combined_score": 0.5274378061294556,
+        "connected_entities": [
+          "chronic phase",
+          "patient"
+        ]
+      },
+      {
+        "chunk_id": "semantic::SHA:a04defd44edd::7",
+        "article_id": "SHA:a04defd44edd",
+        "text": "further experimental studies are necessary to determine the underlying mechanisms and longitudinal studies are required to study the clinical impacts of the current findings .",
+        "vector_similarity": 0.7534127235412598,
+        "graph_distance": null,
+        "combined_score": 0.5273889064788818,
+        "connected_entities": [
+          "experimental studies",
+          "study",
+          "longitudinal studies",
+          "findings",
+          "mechanisms",
+          "clinical",
+          "impacts"
+        ]
+      },
+      {
+        "chunk_id": "semantic::SHA:dba92669c1d0::3",
+        "article_id": "SHA:dba92669c1d0",
+        "text": "participants underwent a detailed clinical evaluation that included recording the symptom scores of five widely used questionnaires .",
+        "vector_similarity": 0.7500476837158203,
+        "graph_distance": null,
+        "combined_score": 0.5250333786010741,
+        "connected_entities": [
+          "questionnaires",
+          "symptom scores",
+          "participants",
+          "clinical evaluation"
+        ]
+      }
+    ],
+    "answer_without_graph": "**Answer:**  \nThe evidence indicates that symptoms are assessed during clinical evaluations for phase I trials (Evidence 5, article_id: SHA:dba92669c1d0), as participants underwent detailed evaluations including symptom scores from standardized questionnaires. However, the provided abstracts do not explicitly state whether symptoms are a determining factor in patient selection for phase I trials. While symptoms are measured, the role of symptoms in eligibility criteria is not clearly defined in the retrieved evidence. Further studies are needed to clarify their impact (Evidence 4, article_id: SHA:a04defd44edd). Thus, the evidence suggests symptoms are part of the evaluation process but does not conclusively establish their significance in patient selection for phase I trials.",
+    "retrieved_with_graph": [
+      {
+        "chunk_id": "semantic::SHA:ae3d301ff3c7::18",
+        "article_id": "SHA:ae3d301ff3c7",
+        "text": "chronic phase , while one patient was",
+        "vector_similarity": 0.7534825801849365,
+        "graph_distance": null,
+        "combined_score": 0.5274378061294556,
+        "connected_entities": [
+          "chronic phase",
+          "patient"
+        ],
+        "graph_centrality": 0.9612404689154856,
+        "final_score": 0.6692064642906189
+      },
+      {
+        "chunk_id": "semantic::SHA:a04defd44edd::7",
+        "article_id": "SHA:a04defd44edd",
+        "text": "further experimental studies are necessary to determine the underlying mechanisms and longitudinal studies are required to study the clinical impacts of the current findings .",
+        "vector_similarity": 0.7534127235412598,
+        "graph_distance": null,
+        "combined_score": 0.5273889064788818,
+        "connected_entities": [
+          "experimental studies",
+          "study",
+          "longitudinal studies",
+          "findings",
+          "mechanisms",
+          "clinical",
+          "impacts"
+        ],
+        "graph_centrality": 0.9612404689154856,
+        "final_score": 0.6691722345352173
+      },
+      {
+        "chunk_id": "semantic::SHA:dba92669c1d0::3",
+        "article_id": "SHA:dba92669c1d0",
+        "text": "participants underwent a detailed clinical evaluation that included recording the symptom scores of five widely used questionnaires .",
+        "vector_similarity": 0.7500476837158203,
+        "graph_distance": null,
+        "combined_score": 0.5250333786010741,
+        "connected_entities": [
+          "questionnaires",
+          "symptom scores",
+          "participants",
+          "clinical evaluation"
+        ],
+        "graph_centrality": 0.9612404689154856,
+        "final_score": 0.6675233650207519
+      },
+      {
+        "chunk_id": "semantic::SHA:f6a32d11986d::15",
+        "article_id": "SHA:f6a32d11986d",
+        "text": "phase i clinical",
+        "vector_similarity": 0.7884612083435059,
+        "graph_distance": null,
+        "combined_score": 0.551922845840454,
+        "connected_entities": [
+          "clinical",
+          "phase"
+        ],
+        "graph_centrality": 0.0,
+        "final_score": 0.3863459920883178
+      },
+      {
+        "chunk_id": "semantic::SHA:b7d3a6a0695d::8",
+        "article_id": "SHA:b7d3a6a0695d",
+        "text": "levels of the subjects were assessed before and after phase i cdp treatment .",
+        "vector_similarity": 0.7732398509979248,
+        "graph_distance": null,
+        "combined_score": 0.5412678956985473,
+        "connected_entities": [
+          "subjects",
+          "levels",
+          "assessed",
+          "phase",
+          "treatment"
+        ],
+        "graph_centrality": 0.0,
+        "final_score": 0.3788875269889831
+      }
+    ],
+    "answer_with_graph": "**Answer:**  \nThe evidence indicates that symptoms are assessed during clinical evaluations for phase I trials (Evidence 3, article_id: SHA:dba92669c1d0), as participants underwent detailed evaluations including symptom scores from questionnaires. However, the retrieved evidence does not explicitly state whether symptoms are a determining factor in selecting patients for phase I trials. Other fragments mention phase I trials (Evidence 4, article_id: SHA:f6a32d11986d) or general assessments (Evidence 5, article_id: SHA:b7d3a6a0695d), but none directly address the role of symptoms in eligibility criteria. Thus, while symptom assessment is part of the process, the evidence is insufficient to confirm whether symptoms directly influence patient selection for phase I trials."
+  },
+  {
+    "question": "Spleen-preserving distal pancreatectomy with resection of the splenic vessels. Should one rely on the short gastric arteries?",
+    "retrieved_without_graph": [
+      {
+        "chunk_id": "semantic::PMID:21904069::1",
+        "article_id": "PMID:21904069",
+        "text": "OBJECTIVE: To ascertain the sources of the blood supply to the spleen after a spleen-preserving distal pancreatectomy with resection of the splenic vessels. CONCLUSION: Experimental, intra- and postoperative instrumental investigations did not show the short gastric arteries to be engaged in the blood supply to the spleen after a spleen-preserving distal pancreatectomy with resection of the splenic vessels.",
+        "vector_similarity": 0.9248344898223877,
+        "graph_distance": null,
+        "combined_score": 0.6473841428756714,
+        "connected_entities": [
+          "spleen-preserving distal",
+          "blood",
+          "splenic vessels",
+          "resection",
+          "sources",
+          "short gastric arteries",
+          "Experimental",
+          "OBJECTIVE",
+          "spleen",
+          "investigations",
+          "intra-",
+          "postoperative"
+        ]
+      },
+      {
+        "chunk_id": "semantic::PMID:21904069::5",
+        "article_id": "PMID:21904069",
+        "text": "CT angiography of the gastric and splenic vessels before and after a spleen-preserving distal pancreatectomy (n=10). In none of the cases did a post-spleen-preserving distal pancreatectomy with resection of the splenic vessels CT angiography delineate the short gastric vessels supplying the spleen.",
+        "vector_similarity": 0.9220092296600342,
+        "graph_distance": null,
+        "combined_score": 0.6454064607620239,
+        "connected_entities": [
+          "splenic vessels",
+          "CT angiography",
+          "spleen",
+          "gastric",
+          "cases",
+          "distal pancreatectomy",
+          "supplying",
+          "spleen-preserving distal pancreatectomy",
+          "short gastric vessels",
+          "resection"
+        ]
+      },
+      {
+        "chunk_id": "semantic::PMID:21904069::0",
+        "article_id": "PMID:21904069",
+        "text": "CONTEXT: Knowing the collaterals is essential for a spleen-preserving distal pancreatectomy with resection of the splenic vessels.",
+        "vector_similarity": 0.8841772079467773,
+        "graph_distance": null,
+        "combined_score": 0.618924045562744,
+        "connected_entities": [
+          "CONTEXT",
+          "Knowing",
+          "resection",
+          "spleen-preserving distal",
+          "collaterals",
+          "splenic vessels"
+        ]
+      },
+      {
+        "chunk_id": "semantic::PMID:21904069::3",
+        "article_id": "PMID:21904069",
+        "text": "Intraoperative color Doppler ultrasound was used for the evaluation of the hilar arterial blood flow at distal pancreatectomy (n=23) after 1) clamping of the splenic artery alone, 2) clamping of the splenic and left gastroepiploic arteries and 3) clamping of the splenic and short gastric arteries.",
+        "vector_similarity": 0.8271567821502686,
+        "graph_distance": null,
+        "combined_score": 0.579009747505188,
+        "connected_entities": [
+          "arterial blood flow",
+          "short gastric arteries",
+          "evaluation",
+          "hilar",
+          "splenic artery",
+          "Doppler ultrasound",
+          "splenic",
+          "distal pancreatectomy",
+          "clamping",
+          "Intraoperative",
+          "left gastroepiploic arteries"
+        ]
+      },
+      {
+        "chunk_id": "semantic::SHA:1008fc3837cf::7",
+        "article_id": "SHA:1008fc3837cf",
+        "text": "splenic injury can be managed conservatively or with arterial embolization depending on the extent of trauma , but splenectomy remains definitive management .",
+        "vector_similarity": 0.7867724895477295,
+        "graph_distance": null,
+        "combined_score": 0.5507407426834106,
+        "connected_entities": [
+          "management",
+          "splenectomy",
+          "trauma",
+          "splenic injury",
+          "arterial embolization",
+          "conservatively"
+        ]
+      }
+    ],
+    "answer_without_graph": "**Answer:**  \nBased on the provided evidence, **one should not rely on the short gastric arteries** for spleen perfusion during spleen-preserving distal pancreatectomy with resection of the splenic vessels.  \n\n- **Evidence 1** (PMID:21904069) states that experimental and intra/postoperative studies did **not detect involvement of the short gastric arteries** in spleen blood supply after this procedure.  \n- **Evidence 2** (PMID:21904069) further supports this, noting that **CT angiography in 10 cases** showed **no postoperative splenic supply from short gastric vessels**.  \n- **Evidence 4** (PMID:21904069) describes intraoperative Doppler ultrasound evaluations, which likely confirmed that alternative vascular pathways (e.g., collaterals) suffice for spleen perfusion, even when short gastric arteries are clamped.  \n\nWhile **Evidence 3** (PMID:21904069) emphasizes the importance of identifying collaterals, the studies collectively indicate that the short gastric arteries are **not critical** for maintaining splenic viability in this context.  \n\n**Note:** The evidence does not explicitly detail the specific collateral pathways, but the absence of short gastric artery involvement suggests reliance on them is unnecessary.  \n\n**Article identifiers:** PMID:21904069, SHA:1008fc3837cf.",
+    "retrieved_with_graph": [
+      {
+        "chunk_id": "semantic::PMID:21904069::3",
+        "article_id": "PMID:21904069",
+        "text": "Intraoperative color Doppler ultrasound was used for the evaluation of the hilar arterial blood flow at distal pancreatectomy (n=23) after 1) clamping of the splenic artery alone, 2) clamping of the splenic and left gastroepiploic arteries and 3) clamping of the splenic and short gastric arteries.",
+        "vector_similarity": 0.8271567821502686,
+        "graph_distance": null,
+        "combined_score": 0.579009747505188,
+        "connected_entities": [
+          "arterial blood flow",
+          "short gastric arteries",
+          "evaluation",
+          "hilar",
+          "splenic artery",
+          "Doppler ultrasound",
+          "splenic",
+          "distal pancreatectomy",
+          "clamping",
+          "Intraoperative",
+          "left gastroepiploic arteries"
+        ],
+        "graph_centrality": 3.559930158648585,
+        "final_score": 0.7053068232536316
+      },
+      {
+        "chunk_id": "semantic::PMID:21904069::5",
+        "article_id": "PMID:21904069",
+        "text": "CT angiography of the gastric and splenic vessels before and after a spleen-preserving distal pancreatectomy (n=10). In none of the cases did a post-spleen-preserving distal pancreatectomy with resection of the splenic vessels CT angiography delineate the short gastric vessels supplying the spleen.",
+        "vector_similarity": 0.9220092296600342,
+        "graph_distance": null,
+        "combined_score": 0.6454064607620239,
+        "connected_entities": [
+          "splenic vessels",
+          "CT angiography",
+          "spleen",
+          "gastric",
+          "cases",
+          "distal pancreatectomy",
+          "supplying",
+          "spleen-preserving distal pancreatectomy",
+          "short gastric vessels",
+          "resection"
+        ],
+        "graph_centrality": 2.632045317409471,
+        "final_score": 0.6735904456930422
+      },
+      {
+        "chunk_id": "semantic::PMID:21904069::0",
+        "article_id": "PMID:21904069",
+        "text": "CONTEXT: Knowing the collaterals is essential for a spleen-preserving distal pancreatectomy with resection of the splenic vessels.",
+        "vector_similarity": 0.8841772079467773,
+        "graph_distance": null,
+        "combined_score": 0.618924045562744,
+        "connected_entities": [
+          "CONTEXT",
+          "Knowing",
+          "resection",
+          "spleen-preserving distal",
+          "collaterals",
+          "splenic vessels"
+        ],
+        "graph_centrality": 1.7275008765693471,
+        "final_score": 0.5788256044751059
+      },
+      {
+        "chunk_id": "semantic::PMID:21904069::1",
+        "article_id": "PMID:21904069",
+        "text": "OBJECTIVE: To ascertain the sources of the blood supply to the spleen after a spleen-preserving distal pancreatectomy with resection of the splenic vessels. CONCLUSION: Experimental, intra- and postoperative instrumental investigations did not show the short gastric arteries to be engaged in the blood supply to the spleen after a spleen-preserving distal pancreatectomy with resection of the splenic vessels.",
+        "vector_similarity": 0.9248344898223877,
+        "graph_distance": null,
+        "combined_score": 0.6473841428756714,
+        "connected_entities": [
+          "spleen-preserving distal",
+          "blood",
+          "splenic vessels",
+          "resection",
+          "sources",
+          "short gastric arteries",
+          "Experimental",
+          "OBJECTIVE",
+          "spleen",
+          "investigations",
+          "intra-",
+          "postoperative"
+        ],
+        "graph_centrality": 1.2252978381361361,
+        "final_score": 0.5564263615527167
+      },
+      {
+        "chunk_id": "semantic::SHA:1008fc3837cf::7",
+        "article_id": "SHA:1008fc3837cf",
+        "text": "splenic injury can be managed conservatively or with arterial embolization depending on the extent of trauma , but splenectomy remains definitive management .",
+        "vector_similarity": 0.7867724895477295,
+        "graph_distance": null,
+        "combined_score": 0.5507407426834106,
+        "connected_entities": [
+          "management",
+          "splenectomy",
+          "trauma",
+          "splenic injury",
+          "arterial embolization",
+          "conservatively"
+        ],
+        "graph_centrality": 1.4028914951739517,
+        "final_score": 0.5037420326430183
+      }
+    ],
+    "answer_with_graph": "**Answer:**  \nBased on the provided evidence, **one should not rely on the short gastric arteries** for spleen preservation during a distal pancreatectomy with resection of the splenic vessels.  \n\n**Retrieved Evidence:**  \n1. **Evidence 4 (PMID:21904069)** explicitly states that experimental, intra- and postoperative instrumental investigations did **not** demonstrate the short gastric arteries as contributors to the spleen's blood supply after such a procedure.  \n2. **Evidence 2 (PMID:21904069)** further supports this, noting that CT angiography failed to delineate the short gastric vessels as supplying the spleen post-surgery.  \n\n**Reasoning:**  \nThe studies collectively indicate that the short gastric arteries are not critical for maintaining splenic perfusion when the splenic vessels are resected. However, the evidence is limited to a single study (PMID:21904069), and no other sources address this specific question. Clinicians should also consider individual anatomical variations and collateral circulation, as highlighted in **Evidence 3 (PMID:21904069)**.  \n\n**Note:** The evidence does not address long-term outcomes or alternative vascular pathways, so further research may be needed for comprehensive guidance."
+  }
+]

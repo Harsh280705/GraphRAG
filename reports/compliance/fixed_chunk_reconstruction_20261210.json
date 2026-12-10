@@ -1,0 +1,9 @@
+{
+  "articles_checked": 5000,
+  "chunks_checked": 19298,
+  "unique_chunk_ids": 19298,
+  "max_token_count": 100,
+  "exact_reconstruction_failures": 0,
+  "failure_examples": [],
+  "status": "PASS"
+}

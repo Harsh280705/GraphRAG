@@ -1,0 +1,290 @@
+{
+  "version": [
+    {
+      "name": "Neo4j Kernel",
+      "versions": [
+        "5.26.4"
+      ],
+      "edition": "community"
+    }
+  ],
+  "apoc_version": [
+    {
+      "version": "5.26.5"
+    }
+  ],
+  "gds_version": [
+    {
+      "gdsVersion": "2.13.4"
+    }
+  ],
+  "constraints": [
+    {
+      "id": 4,
+      "name": "article_id_constraint",
+      "type": "UNIQUENESS",
+      "entityType": "NODE",
+      "labelsOrTypes": [
+        "Article"
+      ],
+      "properties": [
+        "article_id"
+      ],
+      "ownedIndex": "article_id_constraint",
+      "propertyType": null
+    },
+    {
+      "id": 6,
+      "name": "chunk_id_constraint",
+      "type": "UNIQUENESS",
+      "entityType": "NODE",
+      "labelsOrTypes": [
+        "Chunk"
+      ],
+      "properties": [
+        "chunk_id"
+      ],
+      "ownedIndex": "chunk_id_constraint",
+      "propertyType": null
+    },
+    {
+      "id": 8,
+      "name": "entity_identity_constraint",
+      "type": "UNIQUENESS",
+      "entityType": "NODE",
+      "labelsOrTypes": [
+        "Entity"
+      ],
+      "properties": [
+        "normalized_name",
+        "type"
+      ],
+      "ownedIndex": "entity_identity_constraint",
+      "propertyType": null
+    }
+  ],
+  "indexes": [
+    {
+      "id": 3,
+      "name": "article_id_constraint",
+      "state": "ONLINE",
+      "populationPercent": 100.0,
+      "type": "RANGE",
+      "entityType": "NODE",
+      "labelsOrTypes": [
+        "Article"
+      ],
+      "properties": [
+        "article_id"
+      ],
+      "indexProvider": "range-1.0",
+      "owningConstraint": "article_id_constraint",
+      "lastRead": "2026-12-09T14:26:38.078000000+00:00",
+      "readCount": 66150
+    },
+    {
+      "id": 9,
+      "name": "chunk_embedding_index",
+      "state": "ONLINE",
+      "populationPercent": 100.0,
+      "type": "VECTOR",
+      "entityType": "NODE",
+      "labelsOrTypes": [
+        "Chunk"
+      ],
+      "properties": [
+        "embedding"
+      ],
+      "indexProvider": "vector-2.0",
+      "owningConstraint": null,
+      "lastRead": "2026-12-09T16:47:46.319000000+00:00",
+      "readCount": 3768
+    },
+    {
+      "id": 5,
+      "name": "chunk_id_constraint",
+      "state": "ONLINE",
+      "populationPercent": 100.0,
+      "type": "RANGE",
+      "entityType": "NODE",
+      "labelsOrTypes": [
+        "Chunk"
+      ],
+      "properties": [
+        "chunk_id"
+      ],
+      "indexProvider": "range-1.0",
+      "owningConstraint": "chunk_id_constraint",
+      "lastRead": "2026-12-09T16:47:46.383000000+00:00",
+      "readCount": 554172
+    },
+    {
+      "id": 7,
+      "name": "entity_identity_constraint",
+      "state": "ONLINE",
+      "populationPercent": 100.0,
+      "type": "RANGE",
+      "entityType": "NODE",
+      "labelsOrTypes": [
+        "Entity"
+      ],
+      "properties": [
+        "normalized_name",
+        "type"
+      ],
+      "indexProvider": "range-1.0",
+      "owningConstraint": "entity_identity_constraint",
+      "lastRead": "2026-12-09T11:08:29.243000000+00:00",
+      "readCount": 442628
+    },
+    {
+      "id": 1,
+      "name": "index_343aff4e",
+      "state": "ONLINE",
+      "populationPercent": 100.0,
+      "type": "LOOKUP",
+      "entityType": "NODE",
+      "labelsOrTypes": null,
+      "properties": null,
+      "indexProvider": "token-lookup-1.0",
+      "owningConstraint": null,
+      "lastRead": "2026-12-09T16:59:56.167000000+00:00",
+      "readCount": 51
+    },
+    {
+      "id": 2,
+      "name": "index_f7700477",
+      "state": "ONLINE",
+      "populationPercent": 100.0,
+      "type": "LOOKUP",
+      "entityType": "RELATIONSHIP",
+      "labelsOrTypes": null,
+      "properties": null,
+      "indexProvider": "token-lookup-1.0",
+      "owningConstraint": null,
+      "lastRead": "2026-12-09T16:59:56.157000000+00:00",
+      "readCount": 8
+    }
+  ],
+  "counts": {
+    "articles": 5200,
+    "chunks": 48086,
+    "entities": 73877
+  },
+  "relationship_counts": {
+    "HAS_CHUNK": 48086,
+    "MENTIONS": 294874,
+    "SEMANTIC_SIMILAR": 324
+  },
+  "chunks_with_embeddings": 48086,
+  "embedding_dimensions": [
+    {
+      "dim": 384
+    }
+  ],
+  "entity_labels": [
+    {
+      "type": "ENTITY",
+      "n": 73877
+    }
+  ],
+  "duplicate_article_ids": 0,
+  "duplicate_chunk_ids": 0,
+  "chunks_without_one_has_chunk": 0,
+  "articles_without_chunks": 0,
+  "empty_chunks": 0,
+  "self_links": 0,
+  "duplicate_semantic_similar": 0,
+  "semantic_similar_below_or_equal_threshold": 0,
+  "semantic_similar_min_max": {
+    "min_similarity": 0.8500576049770816,
+    "max_similarity": 0.981031765470856,
+    "one": 1.0
+  },
+  "mentions_without_entities": 0,
+  "ten_question_comparison": {
+    "json_records": 10,
+    "csv_records": 10
+  },
+  "fresh_200_graph_keys": [
+    "results",
+    "source"
+  ],
+  "fresh_200_graph_results": {
+    "neo4j_vector_no_expansion": {
+      "recall_at_5": 0.31407883986928087,
+      "recall_at_10": 0.41695576196679135,
+      "mrr": 0.9433333333333335,
+      "questions_evaluated": 200
+    },
+    "graph_expansion_before_gds": {
+      "recall_at_5": 0.31014660543704653,
+      "recall_at_10": 0.4240147654632949,
+      "mrr": 0.94,
+      "questions_evaluated": 200
+    },
+    "graph_expansion_after_gds": {
+      "recall_at_5": 0.2596906129001719,
+      "recall_at_10": 0.4240147654632949,
+      "mrr": 0.7451865079365078,
+      "questions_evaluated": 200
+    },
+    "audit": {
+      "questions_with_missing_gold": 0,
+      "total_graph_only_top10_candidates": 122,
+      "questions_with_varied_page_rank_in_results": 200,
+      "retrieval_k": 10,
+      "expanded_depth": 2,
+      "graph_node_count": 5200,
+      "graph_chunk_count": 48086,
+      "relevance_definition": "retrieved chunk_id is one of the source article's semantic chunk IDs"
+    }
+  },
+  "benchmark_chunks": {
+    "fixed": {
+      "records": 831,
+      "unique_ids": 831,
+      "empty_text": 0,
+      "articles": 200,
+      "fields": [
+        "article_id",
+        "chunk_id",
+        "cluster_id",
+        "sentence_count",
+        "strategy",
+        "text",
+        "token_count"
+      ]
+    },
+    "sentence": {
+      "records": 966,
+      "unique_ids": 966,
+      "empty_text": 0,
+      "articles": 200,
+      "fields": [
+        "article_id",
+        "chunk_id",
+        "cluster_id",
+        "sentence_count",
+        "strategy",
+        "text",
+        "token_count"
+      ]
+    },
+    "semantic": {
+      "records": 2262,
+      "unique_ids": 2262,
+      "empty_text": 0,
+      "articles": 200,
+      "fields": [
+        "article_id",
+        "chunk_id",
+        "cluster_id",
+        "sentence_count",
+        "strategy",
+        "text",
+        "token_count"
+      ]
+    }
+  }
+}

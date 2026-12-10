@@ -1,0 +1,18 @@
+{
+  "source": "NCBI PubMed E-utilities",
+  "query": "hasabstract[filter] AND 2010:2025[dp]",
+  "seed": 42,
+  "selection": "200 required exact PubMedQA PMIDs followed by seeded shuffle of ESearch PMIDs; EFetch records accepted only when PMID and abstract parse successfully",
+  "candidate_count": 17415499,
+  "candidate_ids_returned": 9999,
+  "fetch_ids_attempted": 5100,
+  "valid_unique_articles": 5000,
+  "benchmark_pmids_included": 200,
+  "retrieval_timestamp": "2026-12-09T17:48:05+00:00",
+  "missing_title_count": 0,
+  "missing_pub_date_count": 0,
+  "outputs": [
+    "data\\raw\\pubmed_5000_verified.json",
+    "data\\processed\\pubmed_5000_verified.json"
+  ]
+}

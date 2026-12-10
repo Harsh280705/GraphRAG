@@ -1,0 +1,21 @@
+{
+  "articles": 5000,
+  "chunks": 22661,
+  "article_coverage": 5000,
+  "unique_chunk_ids": true,
+  "missing_sentences": [],
+  "duplicate_sentence_assignments": [],
+  "reordered_articles": [],
+  "invalid_indices": [],
+  "cluster_distribution": {
+    "clusters": 0,
+    "chunks_per_cluster": {}
+  },
+  "overlong_source_sentences": [],
+  "chunks_per_article": {
+    "min": 1,
+    "max": 20,
+    "mean": 4.5322
+  },
+  "passed": true
+}

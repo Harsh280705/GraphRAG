@@ -1,0 +1,23 @@
+{
+  "generated_at": "2026-12-09T18:35:18.233145+00:00",
+  "model": "SciSpacy en_ner_bc5cdr_md 0.5.4",
+  "source_chunks": 52003,
+  "typed_mention_rows": 32465,
+  "entity_type_mention_rows": {
+    "DISEASE": 22762,
+    "CHEMICAL": 9703
+  },
+  "unique_normalized_entities_by_type": {
+    "DISEASE": 6100,
+    "CHEMICAL": 3229
+  },
+  "neo4j_write_calls_result": 32465,
+  "neo4j_statistics": {
+    "article_count": 10000,
+    "chunk_count": 100089,
+    "entity_count": 149417,
+    "relationship_count": 799804,
+    "vector_index_status": "ONLINE"
+  },
+  "note": "Only actual DISEASE and CHEMICAL predictions were inserted; other SciSpacy mentions retain generic ENTITY classification."
+}

@@ -1,0 +1,55 @@
+{
+  "source": "full corpus chunk files",
+  "visualization_sample": {
+    "method": "seed 42; split articles into four strata by semantic chunk count; sample up to configured number of articles per stratum and one random chunk/article",
+    "seed": 42,
+    "sample_per_stratum": 200,
+    "selected_articles": 800,
+    "selected_chunks": 800,
+    "total_semantic_chunks": 52003
+  },
+  "strategies": {
+    "fixed": {
+      "chunks": 19298,
+      "articles": 5000,
+      "tokens": {
+        "min": 1,
+        "max": 100,
+        "mean": 87.20592807544823
+      },
+      "chunks_per_article": {
+        "min": 1,
+        "max": 14,
+        "mean": 3.8596
+      }
+    },
+    "sentence": {
+      "chunks": 22661,
+      "articles": 5000,
+      "tokens": {
+        "min": 2,
+        "max": 100,
+        "mean": 74.2480031772649
+      },
+      "chunks_per_article": {
+        "min": 1,
+        "max": 20,
+        "mean": 4.5322
+      }
+    },
+    "semantic": {
+      "chunks": 52003,
+      "articles": 5000,
+      "tokens": {
+        "min": 2,
+        "max": 100,
+        "mean": 32.35455646789608
+      },
+      "chunks_per_article": {
+        "min": 1,
+        "max": 34,
+        "mean": 10.4006
+      }
+    }
+  }
+}

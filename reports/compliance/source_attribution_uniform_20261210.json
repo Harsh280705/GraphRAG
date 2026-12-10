@@ -1,0 +1,2679 @@
+{
+  "results_path": "D:\\Yantra3loka LLP\\Training\\Week 5 (1 December to 5 December)\\GraphRAG\\reports\\evaluation\\uniform_generation_pubmed_verified_20261210.json",
+  "questions_audited": 200,
+  "questions_with_pmid_citation": 182,
+  "questions_with_only_retrieved_citations": 178,
+  "unsupported_citation_count": 4,
+  "per_question": [
+    {
+      "index": 0,
+      "question_id": "10922093",
+      "citation_pmids": [
+        "10922093"
+      ],
+      "retrieved_source_pmids": [
+        "10922093"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 1,
+      "question_id": "15388567",
+      "citation_pmids": [
+        "15388567"
+      ],
+      "retrieved_source_pmids": [
+        "15388567"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 2,
+      "question_id": "11334578",
+      "citation_pmids": [
+        "11334578"
+      ],
+      "retrieved_source_pmids": [
+        "11334578",
+        "40566830"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 3,
+      "question_id": "25735444",
+      "citation_pmids": [
+        "25735444"
+      ],
+      "retrieved_source_pmids": [
+        "25735444"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 4,
+      "question_id": "26298839",
+      "citation_pmids": [
+        "26298839"
+      ],
+      "retrieved_source_pmids": [
+        "26298839"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 5,
+      "question_id": "19327500",
+      "citation_pmids": [
+        "19327500"
+      ],
+      "retrieved_source_pmids": [
+        "19327500"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 6,
+      "question_id": "22427593",
+      "citation_pmids": [
+        "22427593"
+      ],
+      "retrieved_source_pmids": [
+        "22427593"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 7,
+      "question_id": "23916653",
+      "citation_pmids": [
+        "23916653"
+      ],
+      "retrieved_source_pmids": [
+        "23916653"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 8,
+      "question_id": "21398266",
+      "citation_pmids": [
+        "40728243",
+        "41172229",
+        "41337695"
+      ],
+      "retrieved_source_pmids": [
+        "40728243",
+        "41172229",
+        "41337695"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 9,
+      "question_id": "21904069",
+      "citation_pmids": [
+        "21904069"
+      ],
+      "retrieved_source_pmids": [
+        "21904069"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 10,
+      "question_id": "24748473",
+      "citation_pmids": [
+        "24748473"
+      ],
+      "retrieved_source_pmids": [
+        "24748473"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 11,
+      "question_id": "17312514",
+      "citation_pmids": [
+        "17312514"
+      ],
+      "retrieved_source_pmids": [
+        "17312514"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 12,
+      "question_id": "25501465",
+      "citation_pmids": [
+        "25501465"
+      ],
+      "retrieved_source_pmids": [
+        "25501465"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 13,
+      "question_id": "12442934",
+      "citation_pmids": [
+        "12442934"
+      ],
+      "retrieved_source_pmids": [
+        "12442934"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 14,
+      "question_id": "15466981",
+      "citation_pmids": [
+        "15466981"
+      ],
+      "retrieved_source_pmids": [
+        "15466981"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 15,
+      "question_id": "24519615",
+      "citation_pmids": [
+        "24519615"
+      ],
+      "retrieved_source_pmids": [
+        "24519615"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 16,
+      "question_id": "26965932",
+      "citation_pmids": [
+        "26965932",
+        "40387638"
+      ],
+      "retrieved_source_pmids": [
+        "26965932",
+        "40387638"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 17,
+      "question_id": "21402341",
+      "citation_pmids": [
+        "21402341"
+      ],
+      "retrieved_source_pmids": [
+        "19401574",
+        "21402341",
+        "41117314"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 18,
+      "question_id": "27394685",
+      "citation_pmids": [
+        "27394685"
+      ],
+      "retrieved_source_pmids": [
+        "27394685",
+        "41199812"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 19,
+      "question_id": "23587089",
+      "citation_pmids": [],
+      "retrieved_source_pmids": [
+        "23587089"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": false,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 20,
+      "question_id": "9363244",
+      "citation_pmids": [
+        "9363244"
+      ],
+      "retrieved_source_pmids": [
+        "9363244"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 21,
+      "question_id": "26209118",
+      "citation_pmids": [
+        "26209118"
+      ],
+      "retrieved_source_pmids": [
+        "26209118"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 22,
+      "question_id": "16510651",
+      "citation_pmids": [
+        "16510651"
+      ],
+      "retrieved_source_pmids": [
+        "16510651"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 23,
+      "question_id": "11555508",
+      "citation_pmids": [
+        "11555508"
+      ],
+      "retrieved_source_pmids": [
+        "11555508"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 24,
+      "question_id": "25487603",
+      "citation_pmids": [
+        "25487603"
+      ],
+      "retrieved_source_pmids": [
+        "25487603"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 25,
+      "question_id": "25155638",
+      "citation_pmids": [
+        "25155638"
+      ],
+      "retrieved_source_pmids": [
+        "25155638"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 26,
+      "question_id": "21394762",
+      "citation_pmids": [
+        "21394762"
+      ],
+      "retrieved_source_pmids": [
+        "21394762",
+        "40552437"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 27,
+      "question_id": "15112004",
+      "citation_pmids": [],
+      "retrieved_source_pmids": [
+        "15112004"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": false,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 28,
+      "question_id": "17595200",
+      "citation_pmids": [
+        "17595200",
+        "412879",
+        "41287954"
+      ],
+      "retrieved_source_pmids": [
+        "17595200",
+        "41287954"
+      ],
+      "unsupported_citation_pmids": [
+        "412879"
+      ],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": false
+    },
+    {
+      "index": 29,
+      "question_id": "18928979",
+      "citation_pmids": [
+        "18928979"
+      ],
+      "retrieved_source_pmids": [
+        "18928979"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 30,
+      "question_id": "19108857",
+      "citation_pmids": [
+        "19108857"
+      ],
+      "retrieved_source_pmids": [
+        "19108857"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 31,
+      "question_id": "11053064",
+      "citation_pmids": [
+        "11053064"
+      ],
+      "retrieved_source_pmids": [
+        "11053064"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 32,
+      "question_id": "21848798",
+      "citation_pmids": [
+        "21848798"
+      ],
+      "retrieved_source_pmids": [
+        "21848798"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 33,
+      "question_id": "11776681",
+      "citation_pmids": [
+        "11776681"
+      ],
+      "retrieved_source_pmids": [
+        "11776681"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 34,
+      "question_id": "23870157",
+      "citation_pmids": [
+        "23870157"
+      ],
+      "retrieved_source_pmids": [
+        "23870157",
+        "41481390"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 35,
+      "question_id": "15381614",
+      "citation_pmids": [
+        "15351614",
+        "15381614",
+        "41082700"
+      ],
+      "retrieved_source_pmids": [
+        "15381614",
+        "41082700"
+      ],
+      "unsupported_citation_pmids": [
+        "15351614"
+      ],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": false
+    },
+    {
+      "index": 36,
+      "question_id": "22350859",
+      "citation_pmids": [],
+      "retrieved_source_pmids": [
+        "22350859"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": false,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 37,
+      "question_id": "18284441",
+      "citation_pmids": [
+        "18284441"
+      ],
+      "retrieved_source_pmids": [
+        "18284441"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 38,
+      "question_id": "25481573",
+      "citation_pmids": [
+        "25481573",
+        "40208426",
+        "40747913"
+      ],
+      "retrieved_source_pmids": [
+        "25481573",
+        "40208426",
+        "40747913",
+        "40859848"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 39,
+      "question_id": "10749257",
+      "citation_pmids": [
+        "10749257"
+      ],
+      "retrieved_source_pmids": [
+        "10749257"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 40,
+      "question_id": "23177368",
+      "citation_pmids": [
+        "23177368"
+      ],
+      "retrieved_source_pmids": [
+        "23177368"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 41,
+      "question_id": "11838307",
+      "citation_pmids": [
+        "11838307"
+      ],
+      "retrieved_source_pmids": [
+        "11838307"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 42,
+      "question_id": "12855939",
+      "citation_pmids": [
+        "12855939"
+      ],
+      "retrieved_source_pmids": [
+        "12855939"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 43,
+      "question_id": "15588538",
+      "citation_pmids": [
+        "15588538"
+      ],
+      "retrieved_source_pmids": [
+        "15588538"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 44,
+      "question_id": "23375036",
+      "citation_pmids": [],
+      "retrieved_source_pmids": [
+        "23375036"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": false,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 45,
+      "question_id": "18319270",
+      "citation_pmids": [
+        "18319270"
+      ],
+      "retrieved_source_pmids": [
+        "18319270"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 46,
+      "question_id": "12846929",
+      "citation_pmids": [
+        "12846929"
+      ],
+      "retrieved_source_pmids": [
+        "12846929"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 47,
+      "question_id": "28127977",
+      "citation_pmids": [
+        "28127977"
+      ],
+      "retrieved_source_pmids": [
+        "28127977"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 48,
+      "question_id": "14968373",
+      "citation_pmids": [
+        "14968373"
+      ],
+      "retrieved_source_pmids": [
+        "14968373"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 49,
+      "question_id": "22042121",
+      "citation_pmids": [
+        "22042121"
+      ],
+      "retrieved_source_pmids": [
+        "22042121"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 50,
+      "question_id": "26859535",
+      "citation_pmids": [
+        "26859535"
+      ],
+      "retrieved_source_pmids": [
+        "26859535"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 51,
+      "question_id": "19103915",
+      "citation_pmids": [
+        "19103915"
+      ],
+      "retrieved_source_pmids": [
+        "19103915",
+        "40528369"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 52,
+      "question_id": "22694248",
+      "citation_pmids": [
+        "22694248"
+      ],
+      "retrieved_source_pmids": [
+        "20674150",
+        "22694248"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 53,
+      "question_id": "17008699",
+      "citation_pmids": [
+        "17008699"
+      ],
+      "retrieved_source_pmids": [
+        "17008699"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 54,
+      "question_id": "12006913",
+      "citation_pmids": [
+        "12006913"
+      ],
+      "retrieved_source_pmids": [
+        "12006913"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 55,
+      "question_id": "12913347",
+      "citation_pmids": [
+        "12913347"
+      ],
+      "retrieved_source_pmids": [
+        "12913347"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 56,
+      "question_id": "18472368",
+      "citation_pmids": [
+        "18472368"
+      ],
+      "retrieved_source_pmids": [
+        "12947068",
+        "18472368"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 57,
+      "question_id": "15787677",
+      "citation_pmids": [
+        "15787677"
+      ],
+      "retrieved_source_pmids": [
+        "15787677"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 58,
+      "question_id": "26485091",
+      "citation_pmids": [
+        "26485091"
+      ],
+      "retrieved_source_pmids": [
+        "26485091",
+        "41238953"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 59,
+      "question_id": "22302658",
+      "citation_pmids": [
+        "22302658"
+      ],
+      "retrieved_source_pmids": [
+        "22302658"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 60,
+      "question_id": "19643525",
+      "citation_pmids": [
+        "19643525"
+      ],
+      "retrieved_source_pmids": [
+        "19643525"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 61,
+      "question_id": "20064872",
+      "citation_pmids": [],
+      "retrieved_source_pmids": [],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": false,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 62,
+      "question_id": "19923859",
+      "citation_pmids": [
+        "19923859"
+      ],
+      "retrieved_source_pmids": [
+        "19923859"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 63,
+      "question_id": "27338535",
+      "citation_pmids": [
+        "27338535",
+        "40268474"
+      ],
+      "retrieved_source_pmids": [
+        "27338535",
+        "40268474"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 64,
+      "question_id": "28027677",
+      "citation_pmids": [
+        "28027677"
+      ],
+      "retrieved_source_pmids": [
+        "28027677"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 65,
+      "question_id": "24318956",
+      "citation_pmids": [
+        "24318956"
+      ],
+      "retrieved_source_pmids": [
+        "24318956"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 66,
+      "question_id": "21569408",
+      "citation_pmids": [
+        "21569408"
+      ],
+      "retrieved_source_pmids": [
+        "21569408"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 67,
+      "question_id": "11729377",
+      "citation_pmids": [
+        "11729377",
+        "40178487"
+      ],
+      "retrieved_source_pmids": [
+        "11729377",
+        "40178487"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 68,
+      "question_id": "20871246",
+      "citation_pmids": [
+        "20871246"
+      ],
+      "retrieved_source_pmids": [
+        "20871246"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 69,
+      "question_id": "16418930",
+      "citation_pmids": [
+        "16418930"
+      ],
+      "retrieved_source_pmids": [
+        "16418930",
+        "41340557"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 70,
+      "question_id": "20084845",
+      "citation_pmids": [
+        "20084845"
+      ],
+      "retrieved_source_pmids": [
+        "20084845"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 71,
+      "question_id": "21850494",
+      "citation_pmids": [],
+      "retrieved_source_pmids": [
+        "21850494",
+        "40473434",
+        "41152146",
+        "42327981"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": false,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 72,
+      "question_id": "10331115",
+      "citation_pmids": [
+        "10331115"
+      ],
+      "retrieved_source_pmids": [
+        "10331115",
+        "26485091"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 73,
+      "question_id": "10605400",
+      "citation_pmids": [
+        "10605400"
+      ],
+      "retrieved_source_pmids": [
+        "10605400"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 74,
+      "question_id": "10757151",
+      "citation_pmids": [
+        "10757151"
+      ],
+      "retrieved_source_pmids": [
+        "10757151"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 75,
+      "question_id": "21593045",
+      "citation_pmids": [
+        "21593045"
+      ],
+      "retrieved_source_pmids": [
+        "21593045"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 76,
+      "question_id": "24298614",
+      "citation_pmids": [],
+      "retrieved_source_pmids": [
+        "20674150",
+        "24298614"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": false,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 77,
+      "question_id": "21914194",
+      "citation_pmids": [
+        "21914194"
+      ],
+      "retrieved_source_pmids": [
+        "21914194"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 78,
+      "question_id": "14518645",
+      "citation_pmids": [
+        "14518645"
+      ],
+      "retrieved_source_pmids": [
+        "14518645"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 79,
+      "question_id": "22075911",
+      "citation_pmids": [
+        "22075911"
+      ],
+      "retrieved_source_pmids": [
+        "22075911"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 80,
+      "question_id": "25070942",
+      "citation_pmids": [
+        "25070942"
+      ],
+      "retrieved_source_pmids": [
+        "25070942"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 81,
+      "question_id": "10877371",
+      "citation_pmids": [
+        "10877371"
+      ],
+      "retrieved_source_pmids": [
+        "10877371"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 82,
+      "question_id": "22023714",
+      "citation_pmids": [
+        "22023714"
+      ],
+      "retrieved_source_pmids": [
+        "22023714"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 83,
+      "question_id": "25521278",
+      "citation_pmids": [
+        "25521278"
+      ],
+      "retrieved_source_pmids": [
+        "25521278"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 84,
+      "question_id": "10548670",
+      "citation_pmids": [],
+      "retrieved_source_pmids": [
+        "10548670"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": false,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 85,
+      "question_id": "25304452",
+      "citation_pmids": [
+        "25304452"
+      ],
+      "retrieved_source_pmids": [
+        "25304452"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 86,
+      "question_id": "19145527",
+      "citation_pmids": [
+        "19145527"
+      ],
+      "retrieved_source_pmids": [
+        "19145527"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 87,
+      "question_id": "27615402",
+      "citation_pmids": [],
+      "retrieved_source_pmids": [
+        "27615402"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": false,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 88,
+      "question_id": "12153648",
+      "citation_pmids": [
+        "12153648"
+      ],
+      "retrieved_source_pmids": [
+        "12153648"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 89,
+      "question_id": "17919952",
+      "citation_pmids": [
+        "17919952"
+      ],
+      "retrieved_source_pmids": [
+        "17919952"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 90,
+      "question_id": "26383908",
+      "citation_pmids": [
+        "26383908"
+      ],
+      "retrieved_source_pmids": [
+        "26383908"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 91,
+      "question_id": "25488308",
+      "citation_pmids": [
+        "25488308"
+      ],
+      "retrieved_source_pmids": [
+        "25488308"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 92,
+      "question_id": "23949294",
+      "citation_pmids": [
+        "23949294"
+      ],
+      "retrieved_source_pmids": [
+        "23949294"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 93,
+      "question_id": "26104852",
+      "citation_pmids": [
+        "26104852"
+      ],
+      "retrieved_source_pmids": [
+        "26104852"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 94,
+      "question_id": "24153338",
+      "citation_pmids": [
+        "24153338"
+      ],
+      "retrieved_source_pmids": [
+        "24153338",
+        "41099140",
+        "42639192"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 95,
+      "question_id": "23848044",
+      "citation_pmids": [
+        "23848044",
+        "41195633"
+      ],
+      "retrieved_source_pmids": [
+        "23848044",
+        "40932501",
+        "41195633"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 96,
+      "question_id": "22668852",
+      "citation_pmids": [
+        "22368852",
+        "22668852"
+      ],
+      "retrieved_source_pmids": [
+        "22668852"
+      ],
+      "unsupported_citation_pmids": [
+        "22368852"
+      ],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": false
+    },
+    {
+      "index": 97,
+      "question_id": "19401574",
+      "citation_pmids": [
+        "19401574"
+      ],
+      "retrieved_source_pmids": [
+        "19401574"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 98,
+      "question_id": "12595848",
+      "citation_pmids": [
+        "12595848",
+        "41268913"
+      ],
+      "retrieved_source_pmids": [
+        "12595848",
+        "41268913"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 99,
+      "question_id": "25985014",
+      "citation_pmids": [
+        "25985014"
+      ],
+      "retrieved_source_pmids": [
+        "25985014"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 100,
+      "question_id": "21164063",
+      "citation_pmids": [
+        "21164063"
+      ],
+      "retrieved_source_pmids": [
+        "21164063"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 101,
+      "question_id": "23348330",
+      "citation_pmids": [
+        "23348330"
+      ],
+      "retrieved_source_pmids": [
+        "23348330"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 102,
+      "question_id": "21592383",
+      "citation_pmids": [],
+      "retrieved_source_pmids": [
+        "21592383"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": false,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 103,
+      "question_id": "12121321",
+      "citation_pmids": [
+        "12121321"
+      ],
+      "retrieved_source_pmids": [
+        "12121321"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 104,
+      "question_id": "20497146",
+      "citation_pmids": [
+        "20497146"
+      ],
+      "retrieved_source_pmids": [
+        "20497146"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 105,
+      "question_id": "21873082",
+      "citation_pmids": [
+        "21873082"
+      ],
+      "retrieved_source_pmids": [
+        "21873082"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 106,
+      "question_id": "17914515",
+      "citation_pmids": [
+        "17914515"
+      ],
+      "retrieved_source_pmids": [
+        "17914515"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 107,
+      "question_id": "17971187",
+      "citation_pmids": [
+        "17971187"
+      ],
+      "retrieved_source_pmids": [
+        "17971187"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 108,
+      "question_id": "19664156",
+      "citation_pmids": [
+        "19664156"
+      ],
+      "retrieved_source_pmids": [
+        "19664156"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 109,
+      "question_id": "23052500",
+      "citation_pmids": [
+        "23052500",
+        "41415919"
+      ],
+      "retrieved_source_pmids": [
+        "23052500",
+        "41415919"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 110,
+      "question_id": "26516021",
+      "citation_pmids": [
+        "26516021",
+        "39137271",
+        "40413613",
+        "40821880",
+        "41116101"
+      ],
+      "retrieved_source_pmids": [
+        "26516021",
+        "39137271",
+        "40413613",
+        "40821880",
+        "41116101"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 111,
+      "question_id": "26556589",
+      "citation_pmids": [
+        "26556589"
+      ],
+      "retrieved_source_pmids": [
+        "26556589"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 112,
+      "question_id": "18388848",
+      "citation_pmids": [
+        "18388848"
+      ],
+      "retrieved_source_pmids": [
+        "18388848"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 113,
+      "question_id": "20537205",
+      "citation_pmids": [
+        "20537205"
+      ],
+      "retrieved_source_pmids": [
+        "20537205",
+        "41239162"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 114,
+      "question_id": "12238307",
+      "citation_pmids": [
+        "12238307"
+      ],
+      "retrieved_source_pmids": [
+        "12238307"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 115,
+      "question_id": "27832831",
+      "citation_pmids": [
+        "27832831"
+      ],
+      "retrieved_source_pmids": [
+        "27832831"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 116,
+      "question_id": "18594195",
+      "citation_pmids": [
+        "18594195",
+        "40855621"
+      ],
+      "retrieved_source_pmids": [
+        "18594195",
+        "40855621"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 117,
+      "question_id": "9100537",
+      "citation_pmids": [
+        "9100537"
+      ],
+      "retrieved_source_pmids": [
+        "9100537"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 118,
+      "question_id": "9854965",
+      "citation_pmids": [],
+      "retrieved_source_pmids": [
+        "40085495",
+        "40491346",
+        "41033344",
+        "41166063"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": false,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 119,
+      "question_id": "15687156",
+      "citation_pmids": [
+        "15687156"
+      ],
+      "retrieved_source_pmids": [
+        "15687156"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 120,
+      "question_id": "18537964",
+      "citation_pmids": [
+        "18537964"
+      ],
+      "retrieved_source_pmids": [
+        "18537964"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 121,
+      "question_id": "15222284",
+      "citation_pmids": [
+        "15222284",
+        "15333344"
+      ],
+      "retrieved_source_pmids": [
+        "15222284"
+      ],
+      "unsupported_citation_pmids": [
+        "15333344"
+      ],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": false
+    },
+    {
+      "index": 122,
+      "question_id": "24374414",
+      "citation_pmids": [],
+      "retrieved_source_pmids": [
+        "40970542",
+        "40985098",
+        "41088734",
+        "41475380"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": false,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 123,
+      "question_id": "8910148",
+      "citation_pmids": [
+        "8910148"
+      ],
+      "retrieved_source_pmids": [
+        "8910148"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 124,
+      "question_id": "23264436",
+      "citation_pmids": [
+        "23264436"
+      ],
+      "retrieved_source_pmids": [
+        "23264436"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 125,
+      "question_id": "17306983",
+      "citation_pmids": [
+        "17306983"
+      ],
+      "retrieved_source_pmids": [
+        "17306983"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 126,
+      "question_id": "24669960",
+      "citation_pmids": [
+        "24669960",
+        "41361928"
+      ],
+      "retrieved_source_pmids": [
+        "24669960",
+        "41361928"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 127,
+      "question_id": "21864397",
+      "citation_pmids": [
+        "21864397"
+      ],
+      "retrieved_source_pmids": [
+        "21864397",
+        "42626732"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 128,
+      "question_id": "28407529",
+      "citation_pmids": [
+        "28407529"
+      ],
+      "retrieved_source_pmids": [
+        "28407529"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 129,
+      "question_id": "19615731",
+      "citation_pmids": [
+        "19615731"
+      ],
+      "retrieved_source_pmids": [
+        "19615731"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 130,
+      "question_id": "10732884",
+      "citation_pmids": [
+        "10732884"
+      ],
+      "retrieved_source_pmids": [
+        "10732884"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 131,
+      "question_id": "21689015",
+      "citation_pmids": [
+        "21689015"
+      ],
+      "retrieved_source_pmids": [
+        "21689015"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 132,
+      "question_id": "17551944",
+      "citation_pmids": [
+        "17551944"
+      ],
+      "retrieved_source_pmids": [
+        "17551944"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 133,
+      "question_id": "20530150",
+      "citation_pmids": [
+        "20530150"
+      ],
+      "retrieved_source_pmids": [
+        "20530150",
+        "40880585"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 134,
+      "question_id": "22954812",
+      "citation_pmids": [
+        "22954812"
+      ],
+      "retrieved_source_pmids": [
+        "22954812",
+        "40364549"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 135,
+      "question_id": "15774570",
+      "citation_pmids": [
+        "15774570"
+      ],
+      "retrieved_source_pmids": [
+        "15774570"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 136,
+      "question_id": "9542484",
+      "citation_pmids": [
+        "41266956",
+        "9542484"
+      ],
+      "retrieved_source_pmids": [
+        "41266956",
+        "9542484"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 137,
+      "question_id": "22186742",
+      "citation_pmids": [
+        "22186742"
+      ],
+      "retrieved_source_pmids": [
+        "22186742"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 138,
+      "question_id": "25371231",
+      "citation_pmids": [],
+      "retrieved_source_pmids": [
+        "25304452"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": false,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 139,
+      "question_id": "19406119",
+      "citation_pmids": [
+        "19406119"
+      ],
+      "retrieved_source_pmids": [
+        "19406119"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 140,
+      "question_id": "23347337",
+      "citation_pmids": [
+        "23347337"
+      ],
+      "retrieved_source_pmids": [
+        "23347337"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 141,
+      "question_id": "23359100",
+      "citation_pmids": [
+        "23359100"
+      ],
+      "retrieved_source_pmids": [
+        "23359100"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 142,
+      "question_id": "11138995",
+      "citation_pmids": [
+        "11138995"
+      ],
+      "retrieved_source_pmids": [
+        "11138995"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 143,
+      "question_id": "18307476",
+      "citation_pmids": [
+        "18307476"
+      ],
+      "retrieved_source_pmids": [
+        "18307476"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 144,
+      "question_id": "24599411",
+      "citation_pmids": [
+        "24599411"
+      ],
+      "retrieved_source_pmids": [
+        "20082356",
+        "24599411"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 145,
+      "question_id": "12947068",
+      "citation_pmids": [
+        "12947068"
+      ],
+      "retrieved_source_pmids": [
+        "12947068"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 146,
+      "question_id": "9003088",
+      "citation_pmids": [
+        "9003088"
+      ],
+      "retrieved_source_pmids": [
+        "9003088"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 147,
+      "question_id": "20674150",
+      "citation_pmids": [
+        "20674150",
+        "41401405"
+      ],
+      "retrieved_source_pmids": [
+        "20674150",
+        "41401405"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 148,
+      "question_id": "16253970",
+      "citation_pmids": [
+        "16253970",
+        "43031779"
+      ],
+      "retrieved_source_pmids": [
+        "16253970",
+        "43031779"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 149,
+      "question_id": "24695920",
+      "citation_pmids": [],
+      "retrieved_source_pmids": [
+        "24695920"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": false,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 150,
+      "question_id": "24481006",
+      "citation_pmids": [
+        "24481006"
+      ],
+      "retrieved_source_pmids": [
+        "24481006"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 151,
+      "question_id": "15943725",
+      "citation_pmids": [
+        "15943725"
+      ],
+      "retrieved_source_pmids": [
+        "15943725"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 152,
+      "question_id": "23601294",
+      "citation_pmids": [
+        "23601294"
+      ],
+      "retrieved_source_pmids": [
+        "23601294"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 153,
+      "question_id": "12221908",
+      "citation_pmids": [],
+      "retrieved_source_pmids": [
+        "39973015"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": false,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 154,
+      "question_id": "25443385",
+      "citation_pmids": [
+        "25443385"
+      ],
+      "retrieved_source_pmids": [
+        "25443385"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 155,
+      "question_id": "11567820",
+      "citation_pmids": [
+        "11567820"
+      ],
+      "retrieved_source_pmids": [
+        "11567820",
+        "42626727"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 156,
+      "question_id": "20549895",
+      "citation_pmids": [
+        "20549895"
+      ],
+      "retrieved_source_pmids": [
+        "20549895",
+        "41407507"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 157,
+      "question_id": "17598882",
+      "citation_pmids": [
+        "17598882"
+      ],
+      "retrieved_source_pmids": [
+        "17598882"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 158,
+      "question_id": "21457946",
+      "citation_pmids": [
+        "21457946"
+      ],
+      "retrieved_source_pmids": [
+        "21457946"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 159,
+      "question_id": "26163474",
+      "citation_pmids": [
+        "26163474"
+      ],
+      "retrieved_source_pmids": [
+        "26163474"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 160,
+      "question_id": "10781708",
+      "citation_pmids": [
+        "10781708"
+      ],
+      "retrieved_source_pmids": [
+        "10781708"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 161,
+      "question_id": "18243752",
+      "citation_pmids": [
+        "18243752"
+      ],
+      "retrieved_source_pmids": [
+        "18243752"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 162,
+      "question_id": "10927144",
+      "citation_pmids": [
+        "10927144"
+      ],
+      "retrieved_source_pmids": [
+        "10927144",
+        "40907572"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 163,
+      "question_id": "16319544",
+      "citation_pmids": [
+        "16319544"
+      ],
+      "retrieved_source_pmids": [
+        "16319544",
+        "41132124"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 164,
+      "question_id": "19578820",
+      "citation_pmids": [
+        "19578820"
+      ],
+      "retrieved_source_pmids": [
+        "19578820"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 165,
+      "question_id": "19198736",
+      "citation_pmids": [
+        "19198736",
+        "41340135"
+      ],
+      "retrieved_source_pmids": [
+        "19198736",
+        "41340135"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 166,
+      "question_id": "26085176",
+      "citation_pmids": [
+        "26085176"
+      ],
+      "retrieved_source_pmids": [
+        "26085176"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 167,
+      "question_id": "24340838",
+      "citation_pmids": [
+        "24340838"
+      ],
+      "retrieved_source_pmids": [
+        "24340838"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 168,
+      "question_id": "8262881",
+      "citation_pmids": [
+        "40963292",
+        "8262881"
+      ],
+      "retrieved_source_pmids": [
+        "40963292",
+        "8262881"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 169,
+      "question_id": "15800018",
+      "citation_pmids": [
+        "15800018"
+      ],
+      "retrieved_source_pmids": [
+        "15800018"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 170,
+      "question_id": "15050326",
+      "citation_pmids": [
+        "15050326"
+      ],
+      "retrieved_source_pmids": [
+        "15050326"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 171,
+      "question_id": "20488985",
+      "citation_pmids": [
+        "20488985"
+      ],
+      "retrieved_source_pmids": [
+        "20488985"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 172,
+      "question_id": "10411439",
+      "citation_pmids": [],
+      "retrieved_source_pmids": [
+        "18243752"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": false,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 173,
+      "question_id": "15670262",
+      "citation_pmids": [
+        "15670262"
+      ],
+      "retrieved_source_pmids": [
+        "15670262",
+        "41307525"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 174,
+      "question_id": "23761381",
+      "citation_pmids": [
+        "23761381",
+        "40552655",
+        "41047364"
+      ],
+      "retrieved_source_pmids": [
+        "23761381",
+        "40552655",
+        "41047364"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 175,
+      "question_id": "21431987",
+      "citation_pmids": [
+        "21431987"
+      ],
+      "retrieved_source_pmids": [
+        "21431987"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 176,
+      "question_id": "18619710",
+      "citation_pmids": [
+        "18619710"
+      ],
+      "retrieved_source_pmids": [
+        "18619710"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 177,
+      "question_id": "12920330",
+      "citation_pmids": [
+        "12920330"
+      ],
+      "retrieved_source_pmids": [
+        "12920330"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 178,
+      "question_id": "19546588",
+      "citation_pmids": [
+        "19546588"
+      ],
+      "retrieved_source_pmids": [
+        "19546588"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 179,
+      "question_id": "8165771",
+      "citation_pmids": [
+        "8165771"
+      ],
+      "retrieved_source_pmids": [
+        "8165771"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 180,
+      "question_id": "15141797",
+      "citation_pmids": [
+        "15141797"
+      ],
+      "retrieved_source_pmids": [
+        "15141797",
+        "39113620"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 181,
+      "question_id": "10135926",
+      "citation_pmids": [
+        "10135926"
+      ],
+      "retrieved_source_pmids": [
+        "10135926"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 182,
+      "question_id": "25588461",
+      "citation_pmids": [
+        "25588461"
+      ],
+      "retrieved_source_pmids": [
+        "25588461"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 183,
+      "question_id": "27592038",
+      "citation_pmids": [
+        "27592038"
+      ],
+      "retrieved_source_pmids": [
+        "27592038"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 184,
+      "question_id": "24336869",
+      "citation_pmids": [
+        "24336869",
+        "41117522"
+      ],
+      "retrieved_source_pmids": [
+        "24336869",
+        "41117522"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 185,
+      "question_id": "12684740",
+      "citation_pmids": [],
+      "retrieved_source_pmids": [
+        "12684740"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": false,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 186,
+      "question_id": "24783217",
+      "citation_pmids": [
+        "24783217"
+      ],
+      "retrieved_source_pmids": [
+        "24783217"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 187,
+      "question_id": "18570208",
+      "citation_pmids": [
+        "18570208"
+      ],
+      "retrieved_source_pmids": [
+        "18570208"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 188,
+      "question_id": "25725704",
+      "citation_pmids": [
+        "25725704"
+      ],
+      "retrieved_source_pmids": [
+        "25725704"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 189,
+      "question_id": "20684175",
+      "citation_pmids": [
+        "20684175"
+      ],
+      "retrieved_source_pmids": [
+        "20684175"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 190,
+      "question_id": "16046584",
+      "citation_pmids": [
+        "16046584"
+      ],
+      "retrieved_source_pmids": [
+        "16046584"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 191,
+      "question_id": "23690198",
+      "citation_pmids": [
+        "23690198"
+      ],
+      "retrieved_source_pmids": [
+        "23690198"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 192,
+      "question_id": "21865668",
+      "citation_pmids": [
+        "21865668"
+      ],
+      "retrieved_source_pmids": [
+        "21865668"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 193,
+      "question_id": "10593212",
+      "citation_pmids": [
+        "10593212",
+        "40667880"
+      ],
+      "retrieved_source_pmids": [
+        "10593212",
+        "40667880"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 194,
+      "question_id": "18783922",
+      "citation_pmids": [
+        "12121321",
+        "18783922"
+      ],
+      "retrieved_source_pmids": [
+        "12121321",
+        "18783922"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 195,
+      "question_id": "23072266",
+      "citation_pmids": [],
+      "retrieved_source_pmids": [
+        "23072266",
+        "41185099"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": false,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 196,
+      "question_id": "17682349",
+      "citation_pmids": [
+        "17682349",
+        "41359271"
+      ],
+      "retrieved_source_pmids": [
+        "17682349",
+        "41359271"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 197,
+      "question_id": "20082356",
+      "citation_pmids": [
+        "20082356"
+      ],
+      "retrieved_source_pmids": [
+        "20082356"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 198,
+      "question_id": "22449464",
+      "citation_pmids": [
+        "22449464"
+      ],
+      "retrieved_source_pmids": [
+        "22449464"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    },
+    {
+      "index": 199,
+      "question_id": "15125825",
+      "citation_pmids": [
+        "15125825"
+      ],
+      "retrieved_source_pmids": [
+        "15125825"
+      ],
+      "unsupported_citation_pmids": [],
+      "has_pmid_citation": true,
+      "all_citations_retrieved": true
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "verified_at": "2026-12-09T19:39:57.620963+00:00",
+  "versions": {
+    "neo4j": {
+      "name": "Neo4j Kernel",
+      "version": "5.26.4",
+      "edition": "community"
+    },
+    "apoc": {
+      "version": "5.26.5"
+    },
+    "gds": {
+      "version": "2.13.4"
+    }
+  },
+  "article_count": 10000,
+  "article_pmid_count": 5000,
+  "chunk_count": 100089,
+  "entity_counts_by_type": [
+    {
+      "type": "CHEMICAL",
+      "count": 3229
+    },
+    {
+      "type": "DISEASE",
+      "count": 6100
+    },
+    {
+      "type": "ENTITY",
+      "count": 140088
+    }
+  ],
+  "relationship_counts": [
+    {
+      "type": "HAS_CHUNK",
+      "count": 100089
+    },
+    {
+      "type": "MENTIONS",
+      "count": 697370
+    },
+    {
+      "type": "SEMANTIC_SIMILAR",
+      "count": 2345
+    }
+  ],
+  "embedding_dimensions": {
+    "count": 100089,
+    "min": 384,
+    "max": 384
+  },
+  "vector_index": [
+    {
+      "name": "chunk_embedding_index",
+      "state": "ONLINE",
+      "populationPercent": 100.0
+    }
+  ],
+  "temporary_gds_projections": []
+}

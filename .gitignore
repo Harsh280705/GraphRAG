@@ -1,0 +1,92 @@
+﻿# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+.venv_*/
+env/
+ENV/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+auth.ini
+*.pem
+*.key
+
+# Neo4j / local database / local python runtimes
+.neo4j/
+*.db
+*.db-*
+
+# Logs
+logs/
+*.log
+
+# Data caches/checkpoints and very large local-only dumps
+data/.evaluation_cache/
+*.checkpoint.json
+data/raw/pubmed_5000.json
+data/chunks/pubmed_verified_semantic_chunks_unqualified_backup.jsonl
+
+# Models / large local artifacts (documented for download)
+models/
+
+# Reports (keep key evaluation/compliance reports and screenshots)
+reports/**/*
+!reports/**/
+!reports/**/.gitkeep
+!reports/evaluation/*.json
+!reports/evaluation/*.md
+!reports/evaluation/figures/*.png
+!reports/compliance/*.md
+!reports/compliance/*.json
+!reports/compliance/screenshots/*.png
+!reports/comparisons/*.json
+!reports/comparisons/*.md
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Streamlit
+.streamlit/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Testing / coverage
+.pytest_cache/
+.evaluation_cache/
+.coverage
+htmlcov/
+coverage.xml
+
+# Submission packages / archives
+submission/
+*.zip
+*.sha256
+
+# Agent/tooling
+.github/
+.agents/
+.specify/
+
+# Local temp outputs
+*.tmp
+audit_results.json
+FINAL_COMPLETION_*.md
+FINAL_COMPLETION_*.json
+FINAL_REMEDIATION_PLAN.md
+GRAPHRAG_IMPLEMENTATION_AUDIT.md
